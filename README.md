@@ -7,6 +7,10 @@ Tze Xuan · Private project · Four Singapore wildlife species
 
 **Start with Small 400 for a field trial.** On 113 matched photos it detected 105 of 108 labelled animals with four false alarms at 0.50 confidence. Raising confidence to 0.80 cut that to one false alarm and five misses. Small 399 achieved the highest mAP across strict box overlaps. Whether fewer alerts justify missing additional sightings depends on the review workflow.
 
+## Quick review branch
+
+This lightweight checkout includes [all 80 occlusion labels](galleries/index.html) and [five example scenes](galleries/compare.html) showing the four models. Open the HTML files locally after cloning. The [full comparison scores](results/thresholds.json) cover all 113 photos. For the full photo collection use the main branch once the upload is complete, or recover the prepared datasets from Drive below. Use a separate checkout for recovery. The original 400 training sources and full prediction files required by the replay and audit tools belong to the complete main checkout.
+
 ## Start here
 
 1. To inspect the evidence without a GPU, open the report and the [per-species scores](results/species.md). For the separate test of partly hidden animals see [occlusion results](results/occlusion80.md).
