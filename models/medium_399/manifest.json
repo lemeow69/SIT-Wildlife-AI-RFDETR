@@ -1,0 +1,142 @@
+{
+  "last_ema.pth": {
+    "bytes": 134314436,
+    "sha256": "88870de6ce55a41917bd97c41e78ba1fd14cce4c2f45669c8a3140ce547af0db",
+    "url": "https://drive.google.com/file/d/1DjYqUacQvmnc_qTpCm3wtHJCu3pcFjnF/view?usp=drivesdk"
+  },
+  "checkpoint_best_total.pth": {
+    "bytes": 134313041,
+    "sha256": "057d5dc4d838540a5dd1e6611316dcbd520e18ead0236ab84d904790363efc2d",
+    "url": "https://drive.google.com/file/d/1UJqcgRtAWT8OV5auXQTXykWqjhn6js5b/view?usp=drivesdk"
+  },
+  "checkpoint_24.ckpt": {
+    "bytes": 536790500,
+    "sha256": "2b83d95dfaf7f602ffdff2b60a28002ebe73c6a763156874239f043c6a66e2e4",
+    "url": "https://drive.google.com/file/d/1m5NnSVca-qd2RowN7yDd53ixZUYV9VQ1/view?usp=drivesdk"
+  },
+  "checkpoint_23.ckpt": {
+    "bytes": 536790500,
+    "sha256": "ebbf73e5d9c96a596df6170c04a9167315317209b95148bdcd9a8e95e0a74490",
+    "url": "https://drive.google.com/file/d/15QpSlb7JccslebQO79oGeuRI6NPUHCM5/view?usp=drivesdk"
+  },
+  "checkpoint_22.ckpt": {
+    "bytes": 536790500,
+    "sha256": "ba0468b3e1cfd64019c6ae6bb8d0fc82e67833dd57bc17cdb36a0c78b94efd8a",
+    "url": "https://drive.google.com/file/d/1pynMVwV9kE8Z-sg7YX3UcdmClIS40GoQ/view?usp=drivesdk"
+  },
+  "checkpoint_21.ckpt": {
+    "bytes": 536790500,
+    "sha256": "089ef9fe6c01cbe73a5c2065457b238d792e2756315b83891bb4d4c8ff74cb74",
+    "url": "https://drive.google.com/file/d/1Xqwi7gTxVPuSAsjKlFj7-tredLJNjuMN/view?usp=drivesdk"
+  },
+  "checkpoint_20.ckpt": {
+    "bytes": 536790500,
+    "sha256": "9e810d659e84a011715e7d3f2b628d47294fa68019ae2e29e5bab7dcf99f2968",
+    "url": "https://drive.google.com/file/d/1vclP8t9nJRUph_OE_cmt113LgCDikdXt/view?usp=drivesdk"
+  },
+  "checkpoint_19.ckpt": {
+    "bytes": 536790500,
+    "sha256": "cfacf9137a0d5dca32794974137743e0f2f48b388654daaced30bcb114f747c1",
+    "url": "https://drive.google.com/file/d/1dVmZ70odswsGwl8BLS3qDCoacGNXl1cJ/view?usp=drivesdk"
+  },
+  "checkpoint_18.ckpt": {
+    "bytes": 536790500,
+    "sha256": "de3764eaeb6b218386178d85bd542f29ea0ac5b4419e7603ef11303b5a06656c",
+    "url": "https://drive.google.com/file/d/1SYzh9Ibohp0HvaYm3wEpEtwQQlic4oGQ/view?usp=drivesdk"
+  },
+  "checkpoint_17.ckpt": {
+    "bytes": 536790500,
+    "sha256": "579f36a7658ba874cb530b0c6d40d71723262d9efab70daef1632fe15bcd4545",
+    "url": "https://drive.google.com/file/d/1PFnWC_1OgUKs0IlBKXibCDvTQ5A-IM88/view?usp=drivesdk"
+  },
+  "checkpoint_16.ckpt": {
+    "bytes": 536790500,
+    "sha256": "1f2437e0d6a61b6642833b2ae0a41c52a970700a5062bc0e67f46cf101cd6d07",
+    "url": "https://drive.google.com/file/d/1qZetoe4rcZu4q7wswRnsWGquuW4PkLal/view?usp=drivesdk"
+  },
+  "checkpoint_15.ckpt": {
+    "bytes": 536790500,
+    "sha256": "68c10dd37d887aa93bc6c73f74ad6e5242fe1d1c2ca56c9b126005255624beda",
+    "url": "https://drive.google.com/file/d/1bFwMNZZ8kS534CV5QmkvQk_rKO6PnOHG/view?usp=drivesdk"
+  },
+  "checkpoint_14.ckpt": {
+    "bytes": 536790500,
+    "sha256": "26536917537ab028c867847836305e4bf5568ad4e5d49ce8f4863dc2fd1a8d4b",
+    "url": "https://drive.google.com/file/d/1SQ6NX2PCZ0-EmDz7BKMyJhanyQpPOgDW/view?usp=drivesdk"
+  },
+  "checkpoint_13.ckpt": {
+    "bytes": 536790500,
+    "sha256": "7ed505f2911d2a3331dcafd4e9db82f690b05565ed4226ea02cfd00785295685",
+    "url": "https://drive.google.com/file/d/1Egpd2uvRAIKYas86cMYNYWhkgsxypr8L/view?usp=drivesdk"
+  },
+  "checkpoint_12.ckpt": {
+    "bytes": 536790500,
+    "sha256": "b1767830f3843961a4f511c4a0861d4c0fa71f2cc0c0929d1cd4ec91cbce3020",
+    "url": "https://drive.google.com/file/d/1nerMkJuuhraE6rY_7AcY7DvnF8kBQmKp/view?usp=drivesdk"
+  },
+  "checkpoint_best_ema.pth": {
+    "bytes": 134320145,
+    "sha256": "8fa208a410e620270c9f50e3ce86156dee027dd53ed04f6d9b5325a430f97ce5",
+    "url": "https://drive.google.com/file/d/1iJAg80t5yHBvtLgtp_-ssOE7GbTnt-gx/view?usp=drivesdk"
+  },
+  "checkpoint_11.ckpt": {
+    "bytes": 536790500,
+    "sha256": "a6e2e3f9afe63c6213d06b8eb406d4a1425061ef66cf25e98db188ff6cf5569b",
+    "url": "https://drive.google.com/file/d/1EvUB32MrtkDKlAEw8edsaUKf52JpBn5C/view?usp=drivesdk"
+  },
+  "checkpoint_10.ckpt": {
+    "bytes": 536790500,
+    "sha256": "1b819dc5893286614f09fcc395eca092790cad56da464691ca2227bf2d163f94",
+    "url": "https://drive.google.com/file/d/190Pmj587ObnH49QhJr61aPpi9Bae5ekn/view?usp=drivesdk"
+  },
+  "checkpoint_9.ckpt": {
+    "bytes": 536790500,
+    "sha256": "c8584e899b452cd85d5e5069b7192a1bbf0f5e001c28264a2d3c06bcb150bcd7",
+    "url": "https://drive.google.com/file/d/1qGx7EwGOGTDECugpqjG3vP1KVGj2lsxy/view?usp=drivesdk"
+  },
+  "checkpoint_8.ckpt": {
+    "bytes": 536790500,
+    "sha256": "788fc7749d1fd361c3f1132e3294277f6bfaecfa1f81a260968b0555582d288b",
+    "url": "https://drive.google.com/file/d/1gUw6QDpKg8-P6fGFOQkg3dBJlvB6az-I/view?usp=drivesdk"
+  },
+  "checkpoint_7.ckpt": {
+    "bytes": 536790500,
+    "sha256": "425e540ed55e83a5a426917af2f787de2e8d6ddb4b9e766a29d49ea5e3f996dc",
+    "url": "https://drive.google.com/file/d/13FFCviONqibZoM2uCbQ40J9Lywkq8ziB/view?usp=drivesdk"
+  },
+  "checkpoint_6.ckpt": {
+    "bytes": 536790500,
+    "sha256": "aa594f11339ba718371bc645052bfee72bf7e90125e4c4fcab434aca22acbee8",
+    "url": "https://drive.google.com/file/d/1GurZ4MU5h28IdXRn_KcZOpyEduk0hxl-/view?usp=drivesdk"
+  },
+  "checkpoint_5.ckpt": {
+    "bytes": 536790500,
+    "sha256": "024627db1620cf37a30df2ef05533cb5af5b017923b9a2ec613931894328ae60",
+    "url": "https://drive.google.com/file/d/1X-kK7TVFAcooh4Afi1UIzBdggrNhSwM9/view?usp=drivesdk"
+  },
+  "checkpoint_4.ckpt": {
+    "bytes": 536790500,
+    "sha256": "4012256fef17fa9cb27cd278bcbe79f70412ed8004176abf99bf133d5ff01f0f",
+    "url": "https://drive.google.com/file/d/1W7jWLpadTzcZ_OcT1EdtpKMLU_qHKFEA/view?usp=drivesdk"
+  },
+  "checkpoint_3.ckpt": {
+    "bytes": 536790500,
+    "sha256": "3e68b717fb17e7a478c8184025a543fc7615ee99299dfbd8190615bed46af377",
+    "url": "https://drive.google.com/file/d/1N0z7ncqIY3soQLR4iheIv98Oq_x8Lt48/view?usp=drivesdk"
+  },
+  "checkpoint_2.ckpt": {
+    "bytes": 536790500,
+    "sha256": "813b716bc853e06ecee54212ecdacd02211781305280e6323c8f521ab4a979f1",
+    "url": "https://drive.google.com/file/d/1UeSaazhp3L9_MJm0s6mosm_yFZAqWxiU/view?usp=drivesdk"
+  },
+  "checkpoint_1.ckpt": {
+    "bytes": 536790500,
+    "sha256": "ad2a4392c84d62fb62641b5c690c43458dd5fa13daf63009c5c223e1f5ea5ec8",
+    "url": "https://drive.google.com/file/d/1Yqk0cbpEHv2QQ2NmZa5w9YWLA-ubnOry/view?usp=drivesdk"
+  },
+  "checkpoint_0.ckpt": {
+    "bytes": 536790500,
+    "sha256": "f4086747f27ed213864ab1d84fe047ddf2a66c38fa4d0c121361c06a528c6ea0",
+    "url": "https://drive.google.com/file/d/1kj5ggZkdcIouVFhaa416Fz9fSeDVcm6A/view?usp=drivesdk"
+  }
+}

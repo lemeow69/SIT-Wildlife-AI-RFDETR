@@ -1,0 +1,39 @@
+{
+  "epochs": 25,
+  "batch_size": 2,
+  "grad_accum_steps": 8,
+  "lr": 5e-05,
+  "lr_encoder": 7.5e-05,
+  "amp_dtype": "fp16",
+  "num_workers": 2,
+  "seed": 42,
+  "multi_scale": false,
+  "expanded_scales": false,
+  "scale_jitter": false,
+  "aug_config": {
+    "HorizontalFlip": {
+      "p": 0.5
+    },
+    "RandomBrightnessContrast": {
+      "brightness_limit": 0.1,
+      "contrast_limit": 0.1,
+      "p": 0.3
+    }
+  },
+  "lr_scheduler": "cosine",
+  "lr_scheduler_kwargs": {
+    "min_factor": 0.1
+  },
+  "warmup_epochs": 1,
+  "early_stopping": false,
+  "checkpoint_interval": 1,
+  "run_test": false,
+  "log_per_class_metrics": true,
+  "tensorboard": false,
+  "wandb": false,
+  "mlflow": false,
+  "clearml": false,
+  "eval_batch_size": 2,
+  "augmentation_backend": "cpu",
+  "square_resize_div_64": true
+}

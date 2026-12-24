@@ -1,0 +1,1808 @@
+{
+  "info": {
+    "description": "Expanded natural occlusion test, visible extent boxes"
+  },
+  "images": [
+    {
+      "id": 1,
+      "file_name": "OC-1-01.jpg",
+      "width": 1024,
+      "height": 768,
+      "license": 3,
+      "coco_url": "https://www.inaturalist.org/photos/746558382"
+    },
+    {
+      "id": 2,
+      "file_name": "OC-1-02.jpg",
+      "width": 683,
+      "height": 1024,
+      "license": 2,
+      "coco_url": "https://www.inaturalist.org/photos/675769765"
+    },
+    {
+      "id": 3,
+      "file_name": "OC-1-03.jpg",
+      "width": 1024,
+      "height": 768,
+      "license": 2,
+      "coco_url": "https://www.inaturalist.org/photos/604305050"
+    },
+    {
+      "id": 4,
+      "file_name": "OC-1-04.jpg",
+      "width": 1024,
+      "height": 768,
+      "license": 2,
+      "coco_url": "https://www.inaturalist.org/photos/582843214"
+    },
+    {
+      "id": 5,
+      "file_name": "OC-1-05.jpg",
+      "width": 1024,
+      "height": 768,
+      "license": 3,
+      "coco_url": "https://www.inaturalist.org/photos/740857371"
+    },
+    {
+      "id": 6,
+      "file_name": "OC-1-06.jpg",
+      "width": 1024,
+      "height": 768,
+      "license": 3,
+      "coco_url": "https://www.inaturalist.org/photos/745854312"
+    },
+    {
+      "id": 7,
+      "file_name": "OC-1-07.jpg",
+      "width": 647,
+      "height": 1024,
+      "license": 3,
+      "coco_url": "https://www.inaturalist.org/photos/732452141"
+    },
+    {
+      "id": 8,
+      "file_name": "OC-1-08.jpg",
+      "width": 576,
+      "height": 1024,
+      "license": 3,
+      "coco_url": "https://www.inaturalist.org/photos/722380758"
+    },
+    {
+      "id": 9,
+      "file_name": "OC-1-09.jpg",
+      "width": 1024,
+      "height": 768,
+      "license": 3,
+      "coco_url": "https://www.inaturalist.org/photos/765234930"
+    },
+    {
+      "id": 10,
+      "file_name": "OC-1-10.jpg",
+      "width": 768,
+      "height": 1024,
+      "license": 3,
+      "coco_url": "https://www.inaturalist.org/photos/765194907"
+    },
+    {
+      "id": 11,
+      "file_name": "OC-1-11.jpg",
+      "width": 1024,
+      "height": 768,
+      "license": 3,
+      "coco_url": "https://www.inaturalist.org/photos/764939420"
+    },
+    {
+      "id": 12,
+      "file_name": "OC-1-12.jpg",
+      "width": 1024,
+      "height": 768,
+      "license": 3,
+      "coco_url": "https://www.inaturalist.org/photos/764877102"
+    },
+    {
+      "id": 13,
+      "file_name": "OC-1-13.jpg",
+      "width": 1024,
+      "height": 768,
+      "license": 3,
+      "coco_url": "https://www.inaturalist.org/photos/762236778"
+    },
+    {
+      "id": 14,
+      "file_name": "OC-1-14.jpg",
+      "width": 1024,
+      "height": 684,
+      "license": 2,
+      "coco_url": "https://www.inaturalist.org/photos/761576046"
+    },
+    {
+      "id": 15,
+      "file_name": "OC-1-15.jpg",
+      "width": 1024,
+      "height": 771,
+      "license": 3,
+      "coco_url": "https://www.inaturalist.org/photos/760732178"
+    },
+    {
+      "id": 16,
+      "file_name": "OC-1-16.jpg",
+      "width": 1024,
+      "height": 683,
+      "license": 3,
+      "coco_url": "https://www.inaturalist.org/photos/760306286"
+    },
+    {
+      "id": 17,
+      "file_name": "OC-1-17.jpg",
+      "width": 460,
+      "height": 635,
+      "license": 3,
+      "coco_url": "https://www.inaturalist.org/photos/757142116"
+    },
+    {
+      "id": 18,
+      "file_name": "OC-1-18.jpg",
+      "width": 768,
+      "height": 1024,
+      "license": 3,
+      "coco_url": "https://www.inaturalist.org/photos/753189642"
+    },
+    {
+      "id": 19,
+      "file_name": "OC-1-19.jpg",
+      "width": 768,
+      "height": 1024,
+      "license": 3,
+      "coco_url": "https://www.inaturalist.org/photos/747361971"
+    },
+    {
+      "id": 20,
+      "file_name": "OC-1-20.jpg",
+      "width": 683,
+      "height": 1024,
+      "license": 3,
+      "coco_url": "https://www.inaturalist.org/photos/762823722"
+    },
+    {
+      "id": 21,
+      "file_name": "OC-2-01.jpg",
+      "width": 768,
+      "height": 1024,
+      "license": 3,
+      "coco_url": "https://www.inaturalist.org/photos/733017500"
+    },
+    {
+      "id": 22,
+      "file_name": "OC-2-02.jpg",
+      "width": 1024,
+      "height": 684,
+      "license": 3,
+      "coco_url": "https://www.inaturalist.org/photos/675368544"
+    },
+    {
+      "id": 23,
+      "file_name": "OC-2-03.jpg",
+      "width": 1024,
+      "height": 768,
+      "license": 3,
+      "coco_url": "https://www.inaturalist.org/photos/675237836"
+    },
+    {
+      "id": 24,
+      "file_name": "OC-2-04.jpg",
+      "width": 1024,
+      "height": 683,
+      "license": 3,
+      "coco_url": "https://www.inaturalist.org/photos/643754224"
+    },
+    {
+      "id": 25,
+      "file_name": "OC-2-05.jpg",
+      "width": 1024,
+      "height": 683,
+      "license": 3,
+      "coco_url": "https://www.inaturalist.org/photos/765071443"
+    },
+    {
+      "id": 26,
+      "file_name": "OC-2-06.jpg",
+      "width": 1024,
+      "height": 683,
+      "license": 3,
+      "coco_url": "https://www.inaturalist.org/photos/763807720"
+    },
+    {
+      "id": 27,
+      "file_name": "OC-2-07.jpg",
+      "width": 1024,
+      "height": 1024,
+      "license": 3,
+      "coco_url": "https://www.inaturalist.org/photos/758311867"
+    },
+    {
+      "id": 28,
+      "file_name": "OC-2-08.jpg",
+      "width": 1024,
+      "height": 1017,
+      "license": 2,
+      "coco_url": "https://www.inaturalist.org/photos/730074739"
+    },
+    {
+      "id": 29,
+      "file_name": "OC-2-09.jpg",
+      "width": 1024,
+      "height": 819,
+      "license": 3,
+      "coco_url": "https://www.inaturalist.org/photos/763410698"
+    },
+    {
+      "id": 30,
+      "file_name": "OC-2-10.jpg",
+      "width": 576,
+      "height": 1024,
+      "license": 3,
+      "coco_url": "https://www.inaturalist.org/photos/707746360"
+    },
+    {
+      "id": 31,
+      "file_name": "OC-2-11.jpg",
+      "width": 1024,
+      "height": 719,
+      "license": 3,
+      "coco_url": "https://www.inaturalist.org/photos/681392918"
+    },
+    {
+      "id": 32,
+      "file_name": "OC-2-12.jpg",
+      "width": 1024,
+      "height": 683,
+      "license": 3,
+      "coco_url": "https://www.inaturalist.org/photos/634367025"
+    },
+    {
+      "id": 33,
+      "file_name": "OC-2-13.jpg",
+      "width": 1024,
+      "height": 759,
+      "license": 3,
+      "coco_url": "https://www.inaturalist.org/photos/756409549"
+    },
+    {
+      "id": 34,
+      "file_name": "OC-2-14.jpg",
+      "width": 768,
+      "height": 1024,
+      "license": 3,
+      "coco_url": "https://www.inaturalist.org/photos/752183963"
+    },
+    {
+      "id": 35,
+      "file_name": "OC-2-15.jpg",
+      "width": 1024,
+      "height": 719,
+      "license": 3,
+      "coco_url": "https://www.inaturalist.org/photos/748819740"
+    },
+    {
+      "id": 36,
+      "file_name": "OC-2-16.jpg",
+      "width": 768,
+      "height": 1024,
+      "license": 3,
+      "coco_url": "https://www.inaturalist.org/photos/738355569"
+    },
+    {
+      "id": 37,
+      "file_name": "OC-2-17.jpg",
+      "width": 1024,
+      "height": 677,
+      "license": 3,
+      "coco_url": "https://www.inaturalist.org/photos/735452441"
+    },
+    {
+      "id": 38,
+      "file_name": "OC-2-18.jpg",
+      "width": 1024,
+      "height": 683,
+      "license": 3,
+      "coco_url": "https://www.inaturalist.org/photos/635905718"
+    },
+    {
+      "id": 39,
+      "file_name": "OC-2-19.jpg",
+      "width": 1024,
+      "height": 655,
+      "license": 3,
+      "coco_url": "https://www.inaturalist.org/photos/685193322"
+    },
+    {
+      "id": 40,
+      "file_name": "OC-2-20.jpg",
+      "width": 1024,
+      "height": 683,
+      "license": 3,
+      "coco_url": "https://www.inaturalist.org/photos/747766386"
+    },
+    {
+      "id": 41,
+      "file_name": "OC-3-01.jpg",
+      "width": 1024,
+      "height": 683,
+      "license": 3,
+      "coco_url": "https://www.inaturalist.org/photos/701658144"
+    },
+    {
+      "id": 42,
+      "file_name": "OC-3-02.jpg",
+      "width": 1024,
+      "height": 746,
+      "license": 3,
+      "coco_url": "https://www.inaturalist.org/photos/693249827"
+    },
+    {
+      "id": 43,
+      "file_name": "OC-3-03.jpg",
+      "width": 1024,
+      "height": 769,
+      "license": 3,
+      "coco_url": "https://www.inaturalist.org/photos/641999583"
+    },
+    {
+      "id": 44,
+      "file_name": "OC-3-04.jpg",
+      "width": 1024,
+      "height": 768,
+      "license": 2,
+      "coco_url": "https://www.inaturalist.org/photos/636510281"
+    },
+    {
+      "id": 45,
+      "file_name": "OC-3-05.jpg",
+      "width": 1024,
+      "height": 952,
+      "license": 3,
+      "coco_url": "https://www.inaturalist.org/photos/765254764"
+    },
+    {
+      "id": 46,
+      "file_name": "OC-3-06.jpg",
+      "width": 768,
+      "height": 1024,
+      "license": 3,
+      "coco_url": "https://www.inaturalist.org/photos/763736843"
+    },
+    {
+      "id": 47,
+      "file_name": "OC-3-07.jpg",
+      "width": 1024,
+      "height": 683,
+      "license": 3,
+      "coco_url": "https://www.inaturalist.org/photos/763449882"
+    },
+    {
+      "id": 48,
+      "file_name": "OC-3-08.jpg",
+      "width": 1024,
+      "height": 683,
+      "license": 3,
+      "coco_url": "https://www.inaturalist.org/photos/763447814"
+    },
+    {
+      "id": 49,
+      "file_name": "OC-3-09.jpg",
+      "width": 1024,
+      "height": 768,
+      "license": 2,
+      "coco_url": "https://www.inaturalist.org/photos/762040995"
+    },
+    {
+      "id": 50,
+      "file_name": "OC-3-10.jpg",
+      "width": 768,
+      "height": 1024,
+      "license": 3,
+      "coco_url": "https://www.inaturalist.org/photos/761856886"
+    },
+    {
+      "id": 51,
+      "file_name": "OC-3-11.jpg",
+      "width": 1024,
+      "height": 1024,
+      "license": 3,
+      "coco_url": "https://www.inaturalist.org/photos/761604415"
+    },
+    {
+      "id": 52,
+      "file_name": "OC-3-12.jpg",
+      "width": 768,
+      "height": 1024,
+      "license": 3,
+      "coco_url": "https://www.inaturalist.org/photos/759164068"
+    },
+    {
+      "id": 53,
+      "file_name": "OC-3-13.jpg",
+      "width": 1024,
+      "height": 683,
+      "license": 3,
+      "coco_url": "https://www.inaturalist.org/photos/758719504"
+    },
+    {
+      "id": 54,
+      "file_name": "OC-3-14.jpg",
+      "width": 1024,
+      "height": 683,
+      "license": 2,
+      "coco_url": "https://www.inaturalist.org/photos/738516859"
+    },
+    {
+      "id": 55,
+      "file_name": "OC-3-15.jpg",
+      "width": 1024,
+      "height": 768,
+      "license": 3,
+      "coco_url": "https://www.inaturalist.org/photos/754980421"
+    },
+    {
+      "id": 56,
+      "file_name": "OC-3-16.jpg",
+      "width": 1024,
+      "height": 684,
+      "license": 3,
+      "coco_url": "https://www.inaturalist.org/photos/724452398"
+    },
+    {
+      "id": 57,
+      "file_name": "OC-3-17.jpg",
+      "width": 1024,
+      "height": 683,
+      "license": 3,
+      "coco_url": "https://www.inaturalist.org/photos/715316647"
+    },
+    {
+      "id": 58,
+      "file_name": "OC-3-18.jpg",
+      "width": 1024,
+      "height": 964,
+      "license": 3,
+      "coco_url": "https://www.inaturalist.org/photos/714291938"
+    },
+    {
+      "id": 59,
+      "file_name": "OC-3-19.jpg",
+      "width": 1024,
+      "height": 682,
+      "license": 3,
+      "coco_url": "https://www.inaturalist.org/photos/597904607"
+    },
+    {
+      "id": 60,
+      "file_name": "OC-3-20.jpg",
+      "width": 1024,
+      "height": 719,
+      "license": 3,
+      "coco_url": "https://www.inaturalist.org/photos/609901649"
+    },
+    {
+      "id": 61,
+      "file_name": "OC-4-01.jpg",
+      "width": 1024,
+      "height": 683,
+      "license": 1,
+      "coco_url": "https://www.inaturalist.org/photos/593944117"
+    },
+    {
+      "id": 62,
+      "file_name": "OC-4-02.jpg",
+      "width": 1024,
+      "height": 683,
+      "license": 1,
+      "coco_url": "https://www.inaturalist.org/photos/160563584"
+    },
+    {
+      "id": 63,
+      "file_name": "OC-4-03.jpg",
+      "width": 576,
+      "height": 1024,
+      "license": 2,
+      "coco_url": "https://www.inaturalist.org/photos/758209642"
+    },
+    {
+      "id": 64,
+      "file_name": "OC-4-04.jpg",
+      "width": 1024,
+      "height": 768,
+      "license": 2,
+      "coco_url": "https://www.inaturalist.org/photos/755830740"
+    },
+    {
+      "id": 65,
+      "file_name": "OC-4-05.jpg",
+      "width": 1024,
+      "height": 683,
+      "license": 1,
+      "coco_url": "https://www.inaturalist.org/photos/524308677"
+    },
+    {
+      "id": 66,
+      "file_name": "OC-4-06.jpg",
+      "width": 1024,
+      "height": 575,
+      "license": 1,
+      "coco_url": "https://www.inaturalist.org/photos/262747808"
+    },
+    {
+      "id": 67,
+      "file_name": "OC-4-07.jpg",
+      "width": 576,
+      "height": 1024,
+      "license": 3,
+      "coco_url": "https://www.inaturalist.org/photos/757982435"
+    },
+    {
+      "id": 68,
+      "file_name": "OC-4-08.jpg",
+      "width": 1024,
+      "height": 744,
+      "license": 2,
+      "coco_url": "https://www.inaturalist.org/photos/765116447"
+    },
+    {
+      "id": 69,
+      "file_name": "OC-4-09.jpg",
+      "width": 1024,
+      "height": 577,
+      "license": 3,
+      "coco_url": "https://www.inaturalist.org/photos/765099703"
+    },
+    {
+      "id": 70,
+      "file_name": "OC-4-10.jpg",
+      "width": 1024,
+      "height": 793,
+      "license": 3,
+      "coco_url": "https://www.inaturalist.org/photos/764947109"
+    },
+    {
+      "id": 71,
+      "file_name": "OC-4-11.jpg",
+      "width": 1024,
+      "height": 699,
+      "license": 3,
+      "coco_url": "https://www.inaturalist.org/photos/764877905"
+    },
+    {
+      "id": 72,
+      "file_name": "OC-4-12.jpg",
+      "width": 1024,
+      "height": 768,
+      "license": 3,
+      "coco_url": "https://www.inaturalist.org/photos/764873946"
+    },
+    {
+      "id": 73,
+      "file_name": "OC-4-13.jpg",
+      "width": 771,
+      "height": 1024,
+      "license": 3,
+      "coco_url": "https://www.inaturalist.org/photos/764847930"
+    },
+    {
+      "id": 74,
+      "file_name": "OC-4-14.jpg",
+      "width": 1024,
+      "height": 683,
+      "license": 3,
+      "coco_url": "https://www.inaturalist.org/photos/764697135"
+    },
+    {
+      "id": 75,
+      "file_name": "OC-4-15.jpg",
+      "width": 1024,
+      "height": 576,
+      "license": 3,
+      "coco_url": "https://www.inaturalist.org/photos/764615615"
+    },
+    {
+      "id": 76,
+      "file_name": "OC-4-16.jpg",
+      "width": 1024,
+      "height": 683,
+      "license": 3,
+      "coco_url": "https://www.inaturalist.org/photos/764579120"
+    },
+    {
+      "id": 77,
+      "file_name": "OC-4-17.jpg",
+      "width": 1024,
+      "height": 881,
+      "license": 3,
+      "coco_url": "https://www.inaturalist.org/photos/764582179"
+    },
+    {
+      "id": 78,
+      "file_name": "OC-4-18.jpg",
+      "width": 1024,
+      "height": 768,
+      "license": 3,
+      "coco_url": "https://www.inaturalist.org/photos/764539960"
+    },
+    {
+      "id": 79,
+      "file_name": "OC-4-19.jpg",
+      "width": 768,
+      "height": 1024,
+      "license": 3,
+      "coco_url": "https://www.inaturalist.org/photos/764869579"
+    },
+    {
+      "id": 80,
+      "file_name": "OC-4-20.jpg",
+      "width": 748,
+      "height": 672,
+      "license": 3,
+      "coco_url": "https://www.inaturalist.org/photos/764475569"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 1,
+      "image_id": 1,
+      "category_id": 1,
+      "bbox": [
+        246,
+        200,
+        778,
+        472
+      ],
+      "area": 367216,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 2,
+      "image_id": 2,
+      "category_id": 1,
+      "bbox": [
+        355,
+        133,
+        181,
+        891
+      ],
+      "area": 161271,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 3,
+      "image_id": 3,
+      "category_id": 1,
+      "bbox": [
+        164,
+        280,
+        804,
+        292
+      ],
+      "area": 234768,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 4,
+      "image_id": 4,
+      "category_id": 1,
+      "bbox": [
+        143,
+        150,
+        671,
+        472
+      ],
+      "area": 316712,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 5,
+      "image_id": 5,
+      "category_id": 1,
+      "bbox": [
+        127,
+        0,
+        897,
+        726
+      ],
+      "area": 651222,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 6,
+      "image_id": 6,
+      "category_id": 1,
+      "bbox": [
+        181,
+        161,
+        764,
+        412
+      ],
+      "area": 314768,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 7,
+      "image_id": 7,
+      "category_id": 1,
+      "bbox": [
+        325,
+        329,
+        79,
+        288
+      ],
+      "area": 22752,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 8,
+      "image_id": 8,
+      "category_id": 1,
+      "bbox": [
+        126,
+        358,
+        450,
+        363
+      ],
+      "area": 163350,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 9,
+      "image_id": 9,
+      "category_id": 1,
+      "bbox": [
+        304,
+        424,
+        574,
+        193
+      ],
+      "area": 110782,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 10,
+      "image_id": 10,
+      "category_id": 1,
+      "bbox": [
+        217,
+        294,
+        366,
+        438
+      ],
+      "area": 160308,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 11,
+      "image_id": 11,
+      "category_id": 1,
+      "bbox": [
+        334,
+        268,
+        262,
+        432
+      ],
+      "area": 113184,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 12,
+      "image_id": 12,
+      "category_id": 1,
+      "bbox": [
+        282,
+        159,
+        404,
+        524
+      ],
+      "area": 211696,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 13,
+      "image_id": 13,
+      "category_id": 1,
+      "bbox": [
+        76,
+        243,
+        616,
+        291
+      ],
+      "area": 179256,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 14,
+      "image_id": 14,
+      "category_id": 1,
+      "bbox": [
+        0,
+        112,
+        779,
+        554
+      ],
+      "area": 431566,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 15,
+      "image_id": 15,
+      "category_id": 1,
+      "bbox": [
+        152,
+        312,
+        872,
+        329
+      ],
+      "area": 286888,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 16,
+      "image_id": 16,
+      "category_id": 1,
+      "bbox": [
+        398,
+        102,
+        270,
+        566
+      ],
+      "area": 152820,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 17,
+      "image_id": 17,
+      "category_id": 1,
+      "bbox": [
+        91,
+        115,
+        331,
+        456
+      ],
+      "area": 150936,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 18,
+      "image_id": 18,
+      "category_id": 1,
+      "bbox": [
+        214,
+        462,
+        403,
+        276
+      ],
+      "area": 111228,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 19,
+      "image_id": 19,
+      "category_id": 1,
+      "bbox": [
+        143,
+        287,
+        557,
+        336
+      ],
+      "area": 187152,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 20,
+      "image_id": 20,
+      "category_id": 1,
+      "bbox": [
+        180,
+        352,
+        196,
+        549
+      ],
+      "area": 107604,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 21,
+      "image_id": 21,
+      "category_id": 2,
+      "bbox": [
+        0,
+        325,
+        590,
+        485
+      ],
+      "area": 286150,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 22,
+      "image_id": 22,
+      "category_id": 2,
+      "bbox": [
+        241,
+        349,
+        179,
+        109
+      ],
+      "area": 19511,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 23,
+      "image_id": 23,
+      "category_id": 2,
+      "bbox": [
+        271,
+        230,
+        400,
+        419
+      ],
+      "area": 167600,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 24,
+      "image_id": 24,
+      "category_id": 2,
+      "bbox": [
+        383,
+        294,
+        119,
+        121
+      ],
+      "area": 14399,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 25,
+      "image_id": 25,
+      "category_id": 2,
+      "bbox": [
+        158,
+        171,
+        424,
+        448
+      ],
+      "area": 189952,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 26,
+      "image_id": 26,
+      "category_id": 2,
+      "bbox": [
+        394,
+        128,
+        334,
+        447
+      ],
+      "area": 149298,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 27,
+      "image_id": 27,
+      "category_id": 2,
+      "bbox": [
+        221,
+        195,
+        745,
+        601
+      ],
+      "area": 447745,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 28,
+      "image_id": 28,
+      "category_id": 2,
+      "bbox": [
+        244,
+        303,
+        355,
+        542
+      ],
+      "area": 192410,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 29,
+      "image_id": 29,
+      "category_id": 2,
+      "bbox": [
+        174,
+        226,
+        458,
+        491
+      ],
+      "area": 224878,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 30,
+      "image_id": 30,
+      "category_id": 2,
+      "bbox": [
+        168,
+        437,
+        233,
+        290
+      ],
+      "area": 67570,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 31,
+      "image_id": 31,
+      "category_id": 2,
+      "bbox": [
+        394,
+        158,
+        324,
+        352
+      ],
+      "area": 114048,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 32,
+      "image_id": 32,
+      "category_id": 2,
+      "bbox": [
+        395,
+        140,
+        421,
+        315
+      ],
+      "area": 132615,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 33,
+      "image_id": 33,
+      "category_id": 2,
+      "bbox": [
+        273,
+        175,
+        320,
+        447
+      ],
+      "area": 143040,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 34,
+      "image_id": 34,
+      "category_id": 2,
+      "bbox": [
+        250,
+        376,
+        368,
+        296
+      ],
+      "area": 108928,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 35,
+      "image_id": 35,
+      "category_id": 2,
+      "bbox": [
+        264,
+        290,
+        523,
+        293
+      ],
+      "area": 153239,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 36,
+      "image_id": 36,
+      "category_id": 2,
+      "bbox": [
+        192,
+        239,
+        363,
+        391
+      ],
+      "area": 141933,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 37,
+      "image_id": 37,
+      "category_id": 2,
+      "bbox": [
+        246,
+        138,
+        419,
+        337
+      ],
+      "area": 141203,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 38,
+      "image_id": 38,
+      "category_id": 2,
+      "bbox": [
+        508,
+        148,
+        212,
+        239
+      ],
+      "area": 50668,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 39,
+      "image_id": 39,
+      "category_id": 2,
+      "bbox": [
+        530,
+        186,
+        138,
+        198
+      ],
+      "area": 27324,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 40,
+      "image_id": 40,
+      "category_id": 2,
+      "bbox": [
+        303,
+        376,
+        397,
+        157
+      ],
+      "area": 62329,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 41,
+      "image_id": 41,
+      "category_id": 3,
+      "bbox": [
+        143,
+        31,
+        641,
+        606
+      ],
+      "area": 388446,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 42,
+      "image_id": 42,
+      "category_id": 3,
+      "bbox": [
+        319,
+        94,
+        351,
+        572
+      ],
+      "area": 200772,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 43,
+      "image_id": 43,
+      "category_id": 3,
+      "bbox": [
+        197,
+        165,
+        754,
+        512
+      ],
+      "area": 386048,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 44,
+      "image_id": 44,
+      "category_id": 3,
+      "bbox": [
+        159,
+        98,
+        507,
+        647
+      ],
+      "area": 328029,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 45,
+      "image_id": 45,
+      "category_id": 3,
+      "bbox": [
+        394,
+        248,
+        245,
+        540
+      ],
+      "area": 132300,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 46,
+      "image_id": 46,
+      "category_id": 3,
+      "bbox": [
+        204,
+        440,
+        281,
+        181
+      ],
+      "area": 50861,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 47,
+      "image_id": 47,
+      "category_id": 3,
+      "bbox": [
+        332,
+        277,
+        254,
+        231
+      ],
+      "area": 58674,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 48,
+      "image_id": 48,
+      "category_id": 3,
+      "bbox": [
+        425,
+        124,
+        265,
+        554
+      ],
+      "area": 146810,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 49,
+      "image_id": 49,
+      "category_id": 3,
+      "bbox": [
+        288,
+        83,
+        345,
+        597
+      ],
+      "area": 205965,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 50,
+      "image_id": 50,
+      "category_id": 3,
+      "bbox": [
+        194,
+        224,
+        404,
+        748
+      ],
+      "area": 302192,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 51,
+      "image_id": 51,
+      "category_id": 3,
+      "bbox": [
+        194,
+        11,
+        755,
+        941
+      ],
+      "area": 710455,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 52,
+      "image_id": 52,
+      "category_id": 3,
+      "bbox": [
+        145,
+        307,
+        460,
+        360
+      ],
+      "area": 165600,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 53,
+      "image_id": 53,
+      "category_id": 3,
+      "bbox": [
+        330,
+        260,
+        238,
+        174
+      ],
+      "area": 41412,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 54,
+      "image_id": 54,
+      "category_id": 3,
+      "bbox": [
+        349,
+        181,
+        260,
+        297
+      ],
+      "area": 77220,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 55,
+      "image_id": 55,
+      "category_id": 3,
+      "bbox": [
+        394,
+        201,
+        350,
+        328
+      ],
+      "area": 114800,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 56,
+      "image_id": 56,
+      "category_id": 3,
+      "bbox": [
+        360,
+        285,
+        196,
+        245
+      ],
+      "area": 48020,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 57,
+      "image_id": 57,
+      "category_id": 3,
+      "bbox": [
+        558,
+        298,
+        216,
+        155
+      ],
+      "area": 33480,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 58,
+      "image_id": 58,
+      "category_id": 3,
+      "bbox": [
+        479,
+        453,
+        216,
+        249
+      ],
+      "area": 53784,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 59,
+      "image_id": 59,
+      "category_id": 3,
+      "bbox": [
+        434,
+        76,
+        393,
+        586
+      ],
+      "area": 230298,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 60,
+      "image_id": 60,
+      "category_id": 3,
+      "bbox": [
+        286,
+        280,
+        361,
+        278
+      ],
+      "area": 100358,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 61,
+      "image_id": 61,
+      "category_id": 4,
+      "bbox": [
+        307,
+        210,
+        476,
+        235
+      ],
+      "area": 111860,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 62,
+      "image_id": 62,
+      "category_id": 4,
+      "bbox": [
+        109,
+        176,
+        649,
+        450
+      ],
+      "area": 292050,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 63,
+      "image_id": 63,
+      "category_id": 4,
+      "bbox": [
+        0,
+        494,
+        374,
+        276
+      ],
+      "area": 103224,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 64,
+      "image_id": 64,
+      "category_id": 4,
+      "bbox": [
+        435,
+        251,
+        238,
+        194
+      ],
+      "area": 46172,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 65,
+      "image_id": 65,
+      "category_id": 4,
+      "bbox": [
+        465,
+        277,
+        147,
+        150
+      ],
+      "area": 22050,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 66,
+      "image_id": 66,
+      "category_id": 4,
+      "bbox": [
+        196,
+        195,
+        398,
+        285
+      ],
+      "area": 113430,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 67,
+      "image_id": 67,
+      "category_id": 4,
+      "bbox": [
+        248,
+        546,
+        102,
+        197
+      ],
+      "area": 20094,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 68,
+      "image_id": 68,
+      "category_id": 4,
+      "bbox": [
+        485,
+        193,
+        272,
+        318
+      ],
+      "area": 86496,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 69,
+      "image_id": 69,
+      "category_id": 4,
+      "bbox": [
+        52,
+        115,
+        966,
+        344
+      ],
+      "area": 332304,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 70,
+      "image_id": 70,
+      "category_id": 4,
+      "bbox": [
+        460,
+        193,
+        470,
+        280
+      ],
+      "area": 131600,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 71,
+      "image_id": 71,
+      "category_id": 4,
+      "bbox": [
+        317,
+        219,
+        504,
+        253
+      ],
+      "area": 127512,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 72,
+      "image_id": 72,
+      "category_id": 4,
+      "bbox": [
+        296,
+        352,
+        568,
+        289
+      ],
+      "area": 164152,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 73,
+      "image_id": 73,
+      "category_id": 4,
+      "bbox": [
+        154,
+        276,
+        400,
+        338
+      ],
+      "area": 135200,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 74,
+      "image_id": 74,
+      "category_id": 4,
+      "bbox": [
+        348,
+        292,
+        263,
+        164
+      ],
+      "area": 43132,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 75,
+      "image_id": 75,
+      "category_id": 4,
+      "bbox": [
+        268,
+        181,
+        197,
+        297
+      ],
+      "area": 58509,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 76,
+      "image_id": 76,
+      "category_id": 4,
+      "bbox": [
+        361,
+        328,
+        190,
+        207
+      ],
+      "area": 39330,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 77,
+      "image_id": 77,
+      "category_id": 4,
+      "bbox": [
+        353,
+        263,
+        272,
+        311
+      ],
+      "area": 84592,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 78,
+      "image_id": 78,
+      "category_id": 4,
+      "bbox": [
+        195,
+        234,
+        471,
+        388
+      ],
+      "area": 182748,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 79,
+      "image_id": 79,
+      "category_id": 4,
+      "bbox": [
+        273,
+        396,
+        361,
+        381
+      ],
+      "area": 137541,
+      "iscrowd": 0,
+      "segmentation": []
+    },
+    {
+      "id": 80,
+      "image_id": 80,
+      "category_id": 4,
+      "bbox": [
+        208,
+        99,
+        253,
+        528
+      ],
+      "area": 133584,
+      "iscrowd": 0,
+      "segmentation": []
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "clouded_monitor",
+      "supercategory": "animal"
+    },
+    {
+      "id": 2,
+      "name": "common_emerald_dove",
+      "supercategory": "animal"
+    },
+    {
+      "id": 3,
+      "name": "white_crested_laughingthrush",
+      "supercategory": "animal"
+    },
+    {
+      "id": 4,
+      "name": "spotted_dove",
+      "supercategory": "animal"
+    }
+  ],
+  "licenses": [
+    {
+      "id": 1,
+      "name": "CC0 1.0",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": 2,
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": 3,
+      "name": "CC BY-NC 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+    }
+  ]
+}
