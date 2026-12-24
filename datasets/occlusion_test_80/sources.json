@@ -1,0 +1,802 @@
+[
+  {
+    "species": "clouded_monitor",
+    "photo_id": 746558382,
+    "source_url": "https://www.inaturalist.org/photos/746558382",
+    "observation_url": "https://www.inaturalist.org/observations/406353883",
+    "source_sha256": "b31a7c2d3d57ed494deac6ca8bb94f5955394cfbcbc5008d93c13a4501836c67",
+    "licence": "cc-by-nc",
+    "attribution": "(c) Hugo Sun, some rights reserved (CC BY-NC)",
+    "test_id": "OC-1-01"
+  },
+  {
+    "species": "clouded_monitor",
+    "photo_id": 675769765,
+    "source_url": "https://www.inaturalist.org/photos/675769765",
+    "observation_url": "https://www.inaturalist.org/observations/369930556",
+    "source_sha256": "4a1f2a8d518eb6c7aa19e5317082004a6ca507d78e01e5e2cc6b98522abb18be",
+    "licence": "cc-by",
+    "attribution": "(c) James Hunt, some rights reserved (CC BY)",
+    "test_id": "OC-1-02"
+  },
+  {
+    "species": "clouded_monitor",
+    "photo_id": 604305050,
+    "source_url": "https://www.inaturalist.org/photos/604305050",
+    "observation_url": "https://www.inaturalist.org/observations/332922048",
+    "source_sha256": "26ee6116d8fabb8984a13ac2761cf3820ef83fc56ac801456b1c6c39363acd6f",
+    "licence": "cc-by",
+    "attribution": "(c) Michael Keith, some rights reserved (CC BY)",
+    "test_id": "OC-1-03"
+  },
+  {
+    "species": "clouded_monitor",
+    "photo_id": 582843214,
+    "source_url": "https://www.inaturalist.org/photos/582843214",
+    "observation_url": "https://www.inaturalist.org/observations/322209871",
+    "source_sha256": "eaa04af3fabc7045df3042acdc994385f234616e29d8477ab5b2363c70e77920",
+    "licence": "cc-by",
+    "attribution": "(c) rashidchan, some rights reserved (CC BY)",
+    "test_id": "OC-1-04"
+  },
+  {
+    "species": "clouded_monitor",
+    "photo_id": 740857371,
+    "source_url": "https://www.inaturalist.org/photos/740857371",
+    "observation_url": "https://www.inaturalist.org/observations/403497327",
+    "licence": "cc-by-nc",
+    "attribution": "(c) Mike, some rights reserved (CC BY-NC)",
+    "source_sha256": "1a76dbcb025dc40f3a2183ed434b10cf4b9580039afe8184bdb1d9fd94b66f99",
+    "test_id": "OC-1-05"
+  },
+  {
+    "species": "clouded_monitor",
+    "photo_id": 745854312,
+    "source_url": "https://www.inaturalist.org/photos/745854312",
+    "observation_url": "https://www.inaturalist.org/observations/406003094",
+    "licence": "cc-by-nc",
+    "attribution": "(c) ruddy2410, some rights reserved (CC BY-NC)",
+    "source_sha256": "a2d9c6fd8f3c37e83f056ad9566de370fa7d5362f1eec32d59bcb6e27cfeaa35",
+    "test_id": "OC-1-06"
+  },
+  {
+    "species": "clouded_monitor",
+    "photo_id": 732452141,
+    "source_url": "https://www.inaturalist.org/photos/732452141",
+    "observation_url": "https://www.inaturalist.org/observations/399234494",
+    "licence": "cc-by-nc",
+    "attribution": "(c) Mohd Syafiq Sivakumaran Bin Abdullah, some rights reserved (CC BY-NC)",
+    "source_sha256": "3bdd493444a520ef7c2de2fb942888beb8d3734d2b52141e614945e3eee17874",
+    "test_id": "OC-1-07"
+  },
+  {
+    "species": "clouded_monitor",
+    "photo_id": 722380758,
+    "source_url": "https://www.inaturalist.org/photos/722380758",
+    "observation_url": "https://www.inaturalist.org/observations/394065769",
+    "licence": "cc-by-nc",
+    "attribution": "(c) Alexander Shannon, some rights reserved (CC BY-NC)",
+    "source_sha256": "70ad245a366129733ba2dfe6d65329ccdc14d68ff989b9ed885b8a9f6d8e1459",
+    "test_id": "OC-1-08"
+  },
+  {
+    "species": "clouded_monitor",
+    "photo_id": 765234930,
+    "source_url": "https://www.inaturalist.org/photos/765234930",
+    "observation_url": "https://www.inaturalist.org/observations/415565610",
+    "licence": "cc-by-nc",
+    "attribution": "(c) Kampanat Tharapoom, some rights reserved (CC BY-NC)",
+    "source_sha256": "532a5cf8fc7bff7a9bccafd7e7cfeda9f6a7acc1a503835c79c9aa13e044e08b",
+    "test_id": "OC-1-09"
+  },
+  {
+    "species": "clouded_monitor",
+    "photo_id": 765194907,
+    "source_url": "https://www.inaturalist.org/photos/765194907",
+    "observation_url": "https://www.inaturalist.org/observations/415546455",
+    "licence": "cc-by-nc",
+    "attribution": "(c) ruddy2410, some rights reserved (CC BY-NC)",
+    "source_sha256": "62d8db99af35ff0627d29effb622f0fb6f9f56037c04a77d5c386c4a17e6394b",
+    "test_id": "OC-1-10"
+  },
+  {
+    "species": "clouded_monitor",
+    "photo_id": 764939420,
+    "source_url": "https://www.inaturalist.org/photos/764939420",
+    "observation_url": "https://www.inaturalist.org/observations/415418984",
+    "licence": "cc-by-nc",
+    "attribution": "(c) Stephanie Guerin, some rights reserved (CC BY-NC)",
+    "source_sha256": "f310b3f39081c61cf6598216b3d5720e6ea01191a6df72b99dda99a2ee2b0a47",
+    "test_id": "OC-1-11"
+  },
+  {
+    "species": "clouded_monitor",
+    "photo_id": 764877102,
+    "source_url": "https://www.inaturalist.org/photos/764877102",
+    "observation_url": "https://www.inaturalist.org/observations/415388079",
+    "licence": "cc-by-nc",
+    "attribution": "(c) 捕虫少年, some rights reserved (CC BY-NC)",
+    "source_sha256": "93ffbee28df50838fa3c7781ad1f494768345101ab79a313e436c893abdcc240",
+    "test_id": "OC-1-12"
+  },
+  {
+    "species": "clouded_monitor",
+    "photo_id": 762236778,
+    "source_url": "https://www.inaturalist.org/photos/762236778",
+    "observation_url": "https://www.inaturalist.org/observations/414088765",
+    "licence": "cc-by-nc",
+    "attribution": "(c) margauxpd, some rights reserved (CC BY-NC)",
+    "source_sha256": "74bb9f5eee673ff89b7db5b1f737f4e929d61841dce61715918de5ad80b65ea5",
+    "test_id": "OC-1-13"
+  },
+  {
+    "species": "clouded_monitor",
+    "photo_id": 761576046,
+    "source_url": "https://www.inaturalist.org/photos/761576046",
+    "observation_url": "https://www.inaturalist.org/observations/413759775",
+    "licence": "cc-by",
+    "attribution": "(c) Huey, some rights reserved (CC BY)",
+    "source_sha256": "4fba2505a2ce868cffea5223de723769b88368d17a895d31dd99fea1b5ce506e",
+    "test_id": "OC-1-14"
+  },
+  {
+    "species": "clouded_monitor",
+    "photo_id": 760732178,
+    "source_url": "https://www.inaturalist.org/photos/760732178",
+    "observation_url": "https://www.inaturalist.org/observations/413341408",
+    "licence": "cc-by-nc",
+    "attribution": "(c) drlynda, some rights reserved (CC BY-NC)",
+    "source_sha256": "7e3f8754095c58eef6ef4c3b5e83a637166568c9f9f37cddc7e52fc8eb3df385",
+    "test_id": "OC-1-15"
+  },
+  {
+    "species": "clouded_monitor",
+    "photo_id": 760306286,
+    "source_url": "https://www.inaturalist.org/photos/760306286",
+    "observation_url": "https://www.inaturalist.org/observations/413129532",
+    "licence": "cc-by-nc",
+    "attribution": "(c) supapond13, some rights reserved (CC BY-NC)",
+    "source_sha256": "027571e7108b7bb27723a88367a3deafd024058f810d93de0ef083b758e5cb67",
+    "test_id": "OC-1-16"
+  },
+  {
+    "species": "clouded_monitor",
+    "photo_id": 757142116,
+    "source_url": "https://www.inaturalist.org/photos/757142116",
+    "observation_url": "https://www.inaturalist.org/observations/411560921",
+    "licence": "cc-by-nc",
+    "attribution": "(c) Alexandre Roux, some rights reserved (CC BY-NC)",
+    "source_sha256": "ca7ad17435d1f66d942172c69dcec77039879bbedf7dd3ddd84f5c891414ad46",
+    "test_id": "OC-1-17"
+  },
+  {
+    "species": "clouded_monitor",
+    "photo_id": 753189642,
+    "source_url": "https://www.inaturalist.org/photos/753189642",
+    "observation_url": "https://www.inaturalist.org/observations/409616216",
+    "licence": "cc-by-nc",
+    "attribution": "(c) Ashrithavathsala Kuchana, some rights reserved (CC BY-NC)",
+    "source_sha256": "7629ae1838a1e9c73714fc3aecb949e4096bc4b840f3e2be0a134c3db1c03a03",
+    "test_id": "OC-1-18"
+  },
+  {
+    "species": "clouded_monitor",
+    "photo_id": 747361971,
+    "source_url": "https://www.inaturalist.org/photos/747361971",
+    "observation_url": "https://www.inaturalist.org/observations/406750334",
+    "licence": "cc-by-nc",
+    "attribution": "(c) Kevyn Cheong, some rights reserved (CC BY-NC)",
+    "source_sha256": "f373c09da1e33407d0fe1d6b1cbf4f14f1dd33323e6314d42b4e9448a2fa7350",
+    "test_id": "OC-1-19"
+  },
+  {
+    "species": "clouded_monitor",
+    "photo_id": 762823722,
+    "source_url": "https://www.inaturalist.org/photos/762823722",
+    "observation_url": "https://www.inaturalist.org/observations/414378083",
+    "licence": "cc-by-nc",
+    "attribution": "(c) Iridescence, some rights reserved (CC BY-NC)",
+    "source_sha256": "c25f7bd2c4f3b3dbaff1f0b3991a18485812062a83599732f7daca57c2737747",
+    "test_id": "OC-1-20"
+  },
+  {
+    "species": "common_emerald_dove",
+    "photo_id": 733017500,
+    "source_url": "https://www.inaturalist.org/photos/733017500",
+    "observation_url": "https://www.inaturalist.org/observations/399524936",
+    "source_sha256": "fa4aedcb718b2034581300bfb52b6b9293059c82882a1fdcd698a2a322f05eff",
+    "licence": "cc-by-nc",
+    "attribution": "(c) lukny, some rights reserved (CC BY-NC)",
+    "test_id": "OC-2-01"
+  },
+  {
+    "species": "common_emerald_dove",
+    "photo_id": 675368544,
+    "source_url": "https://www.inaturalist.org/photos/675368544",
+    "observation_url": "https://www.inaturalist.org/observations/369724081",
+    "source_sha256": "4fe1717437a755dbd7ffdbfce71e9bce5ae03aadbd10ed9ffd5b538c361ab075",
+    "licence": "cc-by-nc",
+    "attribution": "(c) Fernando Useros López, some rights reserved (CC BY-NC)",
+    "test_id": "OC-2-02"
+  },
+  {
+    "species": "common_emerald_dove",
+    "photo_id": 675237836,
+    "source_url": "https://www.inaturalist.org/photos/675237836",
+    "observation_url": "https://www.inaturalist.org/observations/369649720",
+    "source_sha256": "b0d70c662d32c8b78456169395cc6d79607e9d4e4eaffea3fade0a3e8639778f",
+    "licence": "cc-by-nc",
+    "attribution": "(c) Yingyod Lapwong, some rights reserved (CC BY-NC)",
+    "test_id": "OC-2-03"
+  },
+  {
+    "species": "common_emerald_dove",
+    "photo_id": 643754224,
+    "source_url": "https://www.inaturalist.org/photos/643754224",
+    "observation_url": "https://www.inaturalist.org/observations/352757300",
+    "source_sha256": "860d309388f39e55afbd89a141ab28728af4cd123d09416abc04bcd74bf965a6",
+    "licence": "cc-by-nc",
+    "attribution": "(c) Ranjit Shewale, some rights reserved (CC BY-NC)",
+    "test_id": "OC-2-04"
+  },
+  {
+    "species": "common_emerald_dove",
+    "photo_id": 765071443,
+    "source_url": "https://www.inaturalist.org/photos/765071443",
+    "observation_url": "https://www.inaturalist.org/observations/415485114",
+    "licence": "cc-by-nc",
+    "attribution": "(c) skoomen, some rights reserved (CC BY-NC)",
+    "source_sha256": "a91307e6a56f445ecfad517785961afc25fb304c70f42da947adc7bd3f216a0b",
+    "test_id": "OC-2-05"
+  },
+  {
+    "species": "common_emerald_dove",
+    "photo_id": 763807720,
+    "source_url": "https://www.inaturalist.org/photos/763807720",
+    "observation_url": "https://www.inaturalist.org/observations/414863282",
+    "licence": "cc-by-nc",
+    "attribution": "(c) usaviah, some rights reserved (CC BY-NC)",
+    "source_sha256": "c3e341535592e80f2c0ef5bb2e3526ac32d15ce610590738e7fb2ccbdd39125a",
+    "test_id": "OC-2-06"
+  },
+  {
+    "species": "common_emerald_dove",
+    "photo_id": 758311867,
+    "source_url": "https://www.inaturalist.org/photos/758311867",
+    "observation_url": "https://www.inaturalist.org/observations/412144410",
+    "licence": "cc-by-nc",
+    "attribution": "(c) big-simonchan, some rights reserved (CC BY-NC)",
+    "source_sha256": "2b3a3fd6819baaf6a13d040b3b8f969e14753df4fa5a4b7d6cbcf8a7e72301d5",
+    "test_id": "OC-2-07"
+  },
+  {
+    "species": "common_emerald_dove",
+    "photo_id": 730074739,
+    "source_url": "https://www.inaturalist.org/photos/730074739",
+    "observation_url": "https://www.inaturalist.org/observations/398011559",
+    "licence": "cc-by",
+    "attribution": "(c) Rejoice Gassah, some rights reserved (CC BY)",
+    "source_sha256": "c74e6ffb0b2238d38fcce5fed90e2c24dc0c7f8f1b85c61d70a6fa6f8ea1dd8a",
+    "test_id": "OC-2-08"
+  },
+  {
+    "species": "common_emerald_dove",
+    "photo_id": 763410698,
+    "source_url": "https://www.inaturalist.org/photos/763410698",
+    "observation_url": "https://www.inaturalist.org/observations/414668661",
+    "licence": "cc-by-nc",
+    "attribution": "(c) boris1214, some rights reserved (CC BY-NC)",
+    "source_sha256": "6033577d06d288d2408ac98917793b9d3dbbade9a6aee7f3680758b8edb97a4e",
+    "test_id": "OC-2-09"
+  },
+  {
+    "species": "common_emerald_dove",
+    "photo_id": 707746360,
+    "source_url": "https://www.inaturalist.org/photos/707746360",
+    "observation_url": "https://www.inaturalist.org/observations/386540180",
+    "licence": "cc-by-nc",
+    "attribution": "(c) Arjun, some rights reserved (CC BY-NC)",
+    "source_sha256": "c081e72d21d2498f3706e47b994178b8327eb53e8b96e12f7f0ba2d77d247761",
+    "test_id": "OC-2-10"
+  },
+  {
+    "species": "common_emerald_dove",
+    "photo_id": 681392918,
+    "source_url": "https://www.inaturalist.org/photos/681392918",
+    "observation_url": "https://www.inaturalist.org/observations/372870840",
+    "licence": "cc-by-nc",
+    "attribution": "(c) 歐陽秀華, some rights reserved (CC BY-NC)",
+    "source_sha256": "23914a368ae4898fce311289583bf0f5a76964abbf8d7769b3b83ae8733fa91f",
+    "test_id": "OC-2-11"
+  },
+  {
+    "species": "common_emerald_dove",
+    "photo_id": 634367025,
+    "source_url": "https://www.inaturalist.org/photos/634367025",
+    "observation_url": "https://www.inaturalist.org/observations/347882453",
+    "licence": "cc-by-nc",
+    "attribution": "(c) Wich’yanan (Jay) Limparungpatthanakij, some rights reserved (CC BY-NC)",
+    "source_sha256": "9365b5a8642e640b0a5d1bfa210722020900d06cecb68ff73738eb9247e92655",
+    "test_id": "OC-2-12"
+  },
+  {
+    "species": "common_emerald_dove",
+    "photo_id": 756409549,
+    "source_url": "https://www.inaturalist.org/photos/756409549",
+    "observation_url": "https://www.inaturalist.org/observations/411199539",
+    "licence": "cc-by-nc",
+    "attribution": "(c) Ruben G., some rights reserved (CC BY-NC)",
+    "source_sha256": "444cb3de74859c022121d335c6a9d5ae81812220189bc604800a88655269256f",
+    "test_id": "OC-2-13"
+  },
+  {
+    "species": "common_emerald_dove",
+    "photo_id": 752183963,
+    "source_url": "https://www.inaturalist.org/photos/752183963",
+    "observation_url": "https://www.inaturalist.org/observations/409126660",
+    "licence": "cc-by-nc",
+    "attribution": "(c) sallyinwellies, some rights reserved (CC BY-NC)",
+    "source_sha256": "ea453fa209b136a161beeea375a37d2aaebda978dba9fbe6d91889980bd6bf7d",
+    "test_id": "OC-2-14"
+  },
+  {
+    "species": "common_emerald_dove",
+    "photo_id": 748819740,
+    "source_url": "https://www.inaturalist.org/photos/748819740",
+    "observation_url": "https://www.inaturalist.org/observations/407484831",
+    "licence": "cc-by-nc",
+    "attribution": "(c) Shubhabrata Sarker, some rights reserved (CC BY-NC)",
+    "source_sha256": "10854275675b266dad7f37871b694f596ae0e97d202b6034cb3f868d02f5f4d0",
+    "test_id": "OC-2-15"
+  },
+  {
+    "species": "common_emerald_dove",
+    "photo_id": 738355569,
+    "source_url": "https://www.inaturalist.org/photos/738355569",
+    "observation_url": "https://www.inaturalist.org/observations/402221540",
+    "licence": "cc-by-nc",
+    "attribution": "(c) Ha Nguyen, some rights reserved (CC BY-NC)",
+    "source_sha256": "6459d63ea1300c46d5db44c7b09b3c5b0b9ba3cfec243b2f091ee03b639274ad",
+    "test_id": "OC-2-16"
+  },
+  {
+    "species": "common_emerald_dove",
+    "photo_id": 735452441,
+    "source_url": "https://www.inaturalist.org/photos/735452441",
+    "observation_url": "https://www.inaturalist.org/observations/400755354",
+    "licence": "cc-by-nc",
+    "attribution": "(c) shikiiiiiiiii, some rights reserved (CC BY-NC)",
+    "source_sha256": "637663bae2073b05e8c524400b291c32a06b511a366567e0de428ee6e8dc6665",
+    "test_id": "OC-2-17"
+  },
+  {
+    "species": "common_emerald_dove",
+    "photo_id": 635905718,
+    "source_url": "https://www.inaturalist.org/photos/635905718",
+    "observation_url": "https://www.inaturalist.org/observations/348655277",
+    "licence": "cc-by-nc",
+    "attribution": "(c) 王學哲, some rights reserved (CC BY-NC)",
+    "source_sha256": "1c89e5a11c82433815c5a7594fabbe2ffda193757422b00dbd19b8aad38968c4",
+    "test_id": "OC-2-18"
+  },
+  {
+    "species": "common_emerald_dove",
+    "photo_id": 685193322,
+    "source_url": "https://www.inaturalist.org/photos/685193322",
+    "observation_url": "https://www.inaturalist.org/observations/374847011",
+    "licence": "cc-by-nc",
+    "attribution": "(c) Yui Hong Chiu, some rights reserved (CC BY-NC)",
+    "source_sha256": "581ce3cd8ec8b60de9449c567dbdcc8d67987cdf50338c96eb2922d46d9e8ecd",
+    "test_id": "OC-2-19"
+  },
+  {
+    "species": "common_emerald_dove",
+    "photo_id": 747766386,
+    "source_url": "https://www.inaturalist.org/photos/747766386",
+    "observation_url": "https://www.inaturalist.org/observations/406954216",
+    "licence": "cc-by-nc",
+    "attribution": "(c) eidolonsky, some rights reserved (CC BY-NC)",
+    "source_sha256": "8e0e798a58946f5cef2775dfde6bb6c8550ceaf17a0eebfe215b7b11ab3e8567",
+    "test_id": "OC-2-20"
+  },
+  {
+    "species": "white_crested_laughingthrush",
+    "photo_id": 701658144,
+    "source_url": "https://www.inaturalist.org/photos/701658144",
+    "observation_url": "https://www.inaturalist.org/observations/383371513",
+    "source_sha256": "46d06db359f55fa8dffc4b73ef5b7516afe7dc6f3c79cf3a5129162fe9dfbdb0",
+    "licence": "cc-by-nc",
+    "attribution": "(c) Phong, some rights reserved (CC BY-NC)",
+    "test_id": "OC-3-01"
+  },
+  {
+    "species": "white_crested_laughingthrush",
+    "photo_id": 693249827,
+    "source_url": "https://www.inaturalist.org/photos/693249827",
+    "observation_url": "https://www.inaturalist.org/observations/379013318",
+    "source_sha256": "e494d5b9881375abf2c2514a6c6f172702971f011b9b5d31fed54f90550b61a6",
+    "licence": "cc-by-nc",
+    "attribution": "(c) Samay Srivastava, some rights reserved (CC BY-NC)",
+    "test_id": "OC-3-02"
+  },
+  {
+    "species": "white_crested_laughingthrush",
+    "photo_id": 641999583,
+    "source_url": "https://www.inaturalist.org/photos/641999583",
+    "observation_url": "https://www.inaturalist.org/observations/351888637",
+    "source_sha256": "28ccc1e7db14c763fdeddfa8bdc7eceb4eb94912e39ba35497e935696d47cb49",
+    "licence": "cc-by-nc",
+    "attribution": "(c) wcyongwc, some rights reserved (CC BY-NC)",
+    "test_id": "OC-3-03"
+  },
+  {
+    "species": "white_crested_laughingthrush",
+    "photo_id": 636510281,
+    "source_url": "https://www.inaturalist.org/photos/636510281",
+    "observation_url": "https://www.inaturalist.org/observations/348962791",
+    "source_sha256": "df876d5b8e17de4e1325458434ea9d4e4a4fc8e0e6c376d82c59dae4f4e9d156",
+    "licence": "cc-by",
+    "attribution": "(c) Sagnik Dutta Roy, some rights reserved (CC BY)",
+    "test_id": "OC-3-04"
+  },
+  {
+    "species": "white_crested_laughingthrush",
+    "photo_id": 765254764,
+    "source_url": "https://www.inaturalist.org/photos/765254764",
+    "observation_url": "https://www.inaturalist.org/observations/415576357",
+    "licence": "cc-by-nc",
+    "attribution": "(c) Jum Singthong, some rights reserved (CC BY-NC)",
+    "source_sha256": "6d12ed1d40877782d6becd5ed0590ea9fd91dea5ff78e2bcc39f3131ba7494b2",
+    "test_id": "OC-3-05"
+  },
+  {
+    "species": "white_crested_laughingthrush",
+    "photo_id": 763736843,
+    "source_url": "https://www.inaturalist.org/photos/763736843",
+    "observation_url": "https://www.inaturalist.org/observations/414828171",
+    "licence": "cc-by-nc",
+    "attribution": "(c) Anirudh Choudhary, some rights reserved (CC BY-NC)",
+    "source_sha256": "026080043336d5b0c616b2cecd73ac95b59dfe4fba5319899dc9ee67361f9090",
+    "test_id": "OC-3-06"
+  },
+  {
+    "species": "white_crested_laughingthrush",
+    "photo_id": 763449882,
+    "source_url": "https://www.inaturalist.org/photos/763449882",
+    "observation_url": "https://www.inaturalist.org/observations/414688993",
+    "licence": "cc-by-nc",
+    "attribution": "(c) Matin, some rights reserved (CC BY-NC)",
+    "source_sha256": "1cc5e8a3e2da5ea501c0d3d1bb5483b77a54b85bd9149897dcf1738295631b65",
+    "test_id": "OC-3-07"
+  },
+  {
+    "species": "white_crested_laughingthrush",
+    "photo_id": 763447814,
+    "source_url": "https://www.inaturalist.org/photos/763447814",
+    "observation_url": "https://www.inaturalist.org/observations/414688135",
+    "licence": "cc-by-nc",
+    "attribution": "(c) Ultraman Max, some rights reserved (CC BY-NC)",
+    "source_sha256": "c9b55936500c4933b462e4a3258d61fb1e7d0eca49fe07a94df4d97d23c6cb0f",
+    "test_id": "OC-3-08"
+  },
+  {
+    "species": "white_crested_laughingthrush",
+    "photo_id": 762040995,
+    "source_url": "https://www.inaturalist.org/photos/762040995",
+    "observation_url": "https://www.inaturalist.org/observations/413990993",
+    "licence": "cc-by",
+    "attribution": "(c) Sagnik Dutta Roy, some rights reserved (CC BY)",
+    "source_sha256": "456fd7a08a97c9e98567a259884deecfb2ab2981212c58dd655713d6dfb18c7b",
+    "test_id": "OC-3-09"
+  },
+  {
+    "species": "white_crested_laughingthrush",
+    "photo_id": 761856886,
+    "source_url": "https://www.inaturalist.org/photos/761856886",
+    "observation_url": "https://www.inaturalist.org/observations/413899902",
+    "licence": "cc-by-nc",
+    "attribution": "(c) Gable, some rights reserved (CC BY-NC)",
+    "source_sha256": "1911d4f05df139022f98f325ae14e66cefe089dc2fe187cfb00039d95c064ca6",
+    "test_id": "OC-3-10"
+  },
+  {
+    "species": "white_crested_laughingthrush",
+    "photo_id": 761604415,
+    "source_url": "https://www.inaturalist.org/photos/761604415",
+    "observation_url": "https://www.inaturalist.org/observations/413774009",
+    "licence": "cc-by-nc",
+    "attribution": "(c) big-simonchan, some rights reserved (CC BY-NC)",
+    "source_sha256": "9625cec983c21a5880b13947e0d98d27ecb7e78d431a7d865c0b721932f19ab9",
+    "test_id": "OC-3-11"
+  },
+  {
+    "species": "white_crested_laughingthrush",
+    "photo_id": 759164068,
+    "source_url": "https://www.inaturalist.org/photos/759164068",
+    "observation_url": "https://www.inaturalist.org/observations/412562941",
+    "licence": "cc-by-nc",
+    "attribution": "(c) George Lynch, some rights reserved (CC BY-NC)",
+    "source_sha256": "cc610e953d9b187456c0780a49ecdc58d0e22bf5e24d594a30c41525f0be76f3",
+    "test_id": "OC-3-12"
+  },
+  {
+    "species": "white_crested_laughingthrush",
+    "photo_id": 758719504,
+    "source_url": "https://www.inaturalist.org/photos/758719504",
+    "observation_url": "https://www.inaturalist.org/observations/412344297",
+    "licence": "cc-by-nc",
+    "attribution": "(c) Wich’yanan (Jay) Limparungpatthanakij, some rights reserved (CC BY-NC)",
+    "source_sha256": "1dc841fa398663edb63941584dbff3ce4728caa9113e576d2d5743a7d73a5072",
+    "test_id": "OC-3-13"
+  },
+  {
+    "species": "white_crested_laughingthrush",
+    "photo_id": 738516859,
+    "source_url": "https://www.inaturalist.org/photos/738516859",
+    "observation_url": "https://www.inaturalist.org/observations/402315987",
+    "licence": "cc-by",
+    "attribution": "(c) Barry Stewart, some rights reserved (CC BY)",
+    "source_sha256": "3792b7a4faff21b762d171484cf4f194a212d9f92cf689684db9430a2167986f",
+    "test_id": "OC-3-14"
+  },
+  {
+    "species": "white_crested_laughingthrush",
+    "photo_id": 754980421,
+    "source_url": "https://www.inaturalist.org/photos/754980421",
+    "observation_url": "https://www.inaturalist.org/observations/410496739",
+    "licence": "cc-by-nc",
+    "attribution": "(c) ngwj, some rights reserved (CC BY-NC)",
+    "source_sha256": "27db154cbcbf94b4c1e0df65849062b84835c909c6d7b65a756538a10e6cf727",
+    "test_id": "OC-3-15"
+  },
+  {
+    "species": "white_crested_laughingthrush",
+    "photo_id": 724452398,
+    "source_url": "https://www.inaturalist.org/photos/724452398",
+    "observation_url": "https://www.inaturalist.org/observations/395119448",
+    "licence": "cc-by-nc",
+    "attribution": "(c) bluebottle77, some rights reserved (CC BY-NC)",
+    "source_sha256": "e3b29a722b3d4278df1ef35c02feb646349dd7221add589e65e35268558c35f4",
+    "test_id": "OC-3-16"
+  },
+  {
+    "species": "white_crested_laughingthrush",
+    "photo_id": 715316647,
+    "source_url": "https://www.inaturalist.org/photos/715316647",
+    "observation_url": "https://www.inaturalist.org/observations/390443160",
+    "licence": "cc-by-nc",
+    "attribution": "(c) Mahadi Sugiri, some rights reserved (CC BY-NC)",
+    "source_sha256": "9cf46b701dec17d73bf57945104f0cceebb5559f86b2de07c743c6108bf9a95b",
+    "test_id": "OC-3-17"
+  },
+  {
+    "species": "white_crested_laughingthrush",
+    "photo_id": 714291938,
+    "source_url": "https://www.inaturalist.org/photos/714291938",
+    "observation_url": "https://www.inaturalist.org/observations/389921684",
+    "licence": "cc-by-nc",
+    "attribution": "(c) ncioem, some rights reserved (CC BY-NC)",
+    "source_sha256": "29d0c4007eec235db2364f0214fd9d515b646fc22d4b21b3f3f687bef55cd9d1",
+    "test_id": "OC-3-18"
+  },
+  {
+    "species": "white_crested_laughingthrush",
+    "photo_id": 597904607,
+    "source_url": "https://www.inaturalist.org/photos/597904607",
+    "observation_url": "https://www.inaturalist.org/observations/329804601",
+    "licence": "cc-by-nc",
+    "attribution": "(c) S.Bidouze, some rights reserved (CC BY-NC)",
+    "source_sha256": "5cef2c60e9aa5cdfe56073c08be7946301425f9ed2a03a25390bcc37255ca236",
+    "test_id": "OC-3-19"
+  },
+  {
+    "species": "white_crested_laughingthrush",
+    "photo_id": 609901649,
+    "source_url": "https://www.inaturalist.org/photos/609901649",
+    "observation_url": "https://www.inaturalist.org/observations/335700592",
+    "licence": "cc-by-nc",
+    "attribution": "(c) KOFANG, some rights reserved (CC BY-NC)",
+    "source_sha256": "fb5f7060dbdce0795e14abf46d56200a38a8a4439b08206ee34f4d15bae79ecc",
+    "test_id": "OC-3-20"
+  },
+  {
+    "species": "spotted_dove",
+    "photo_id": 593944117,
+    "source_url": "https://www.inaturalist.org/photos/593944117",
+    "observation_url": "https://www.inaturalist.org/observations/327818050",
+    "source_sha256": "256a1d6cbee64be46c16c7cdd11b87382f5244da81c1bc522cfa5e11ad861c41",
+    "licence": "cc0",
+    "attribution": "no rights reserved",
+    "test_id": "OC-4-01"
+  },
+  {
+    "species": "spotted_dove",
+    "photo_id": 160563584,
+    "source_url": "https://www.inaturalist.org/photos/160563584",
+    "observation_url": "https://www.inaturalist.org/observations/96633324",
+    "source_sha256": "1c406fa070c781d6f59a9dd14d90fe8926bd9660dd6dba9c3c4c4f74757c90ec",
+    "licence": "cc0",
+    "attribution": "no rights reserved",
+    "test_id": "OC-4-02"
+  },
+  {
+    "species": "spotted_dove",
+    "photo_id": 758209642,
+    "source_url": "https://www.inaturalist.org/photos/758209642",
+    "observation_url": "https://www.inaturalist.org/observations/412094704",
+    "source_sha256": "a30f42569ecca0d345b0a111720229cc5cdf645c9b75bbb618decdb5fae690a5",
+    "licence": "cc-by",
+    "attribution": "(c) Vladislav Isaev, some rights reserved (CC BY)",
+    "test_id": "OC-4-03"
+  },
+  {
+    "species": "spotted_dove",
+    "photo_id": 755830740,
+    "source_url": "https://www.inaturalist.org/photos/755830740",
+    "observation_url": "https://www.inaturalist.org/observations/410911972",
+    "source_sha256": "dd3b7f5ade501819eff7cc86d2faa3f7e82241b11f87ea8b534e0d2bb897bb30",
+    "licence": "cc-by",
+    "attribution": "(c) Yildiray Haidar Jabbar, some rights reserved (CC BY)",
+    "test_id": "OC-4-04"
+  },
+  {
+    "species": "spotted_dove",
+    "photo_id": 524308677,
+    "source_url": "https://www.inaturalist.org/photos/524308677",
+    "observation_url": "https://www.inaturalist.org/observations/291406948",
+    "licence": "cc0",
+    "attribution": "no rights reserved",
+    "source_sha256": "5bd1566396fdb639b125d79039647d07cc2fe973ee823bfe9261d5db539a18d0",
+    "test_id": "OC-4-05"
+  },
+  {
+    "species": "spotted_dove",
+    "photo_id": 262747808,
+    "source_url": "https://www.inaturalist.org/photos/262747808",
+    "observation_url": "https://www.inaturalist.org/observations/152217958",
+    "licence": "cc0",
+    "attribution": "no rights reserved",
+    "source_sha256": "61232c675627b1bc5ab4ea02cac5b0b62999d5caa641925f11d13956cf533c49",
+    "test_id": "OC-4-06"
+  },
+  {
+    "species": "spotted_dove",
+    "photo_id": 757982435,
+    "source_url": "https://www.inaturalist.org/photos/757982435",
+    "observation_url": "https://www.inaturalist.org/observations/411982764",
+    "licence": "cc-by-nc",
+    "attribution": "(c) cathy, some rights reserved (CC BY-NC)",
+    "source_sha256": "bdb8bf6c197e1439eb18d38ffef1ed5a72157a9d00ca94ca384dbbc6e8f5d078",
+    "test_id": "OC-4-07"
+  },
+  {
+    "species": "spotted_dove",
+    "photo_id": 765116447,
+    "source_url": "https://www.inaturalist.org/photos/765116447",
+    "observation_url": "https://www.inaturalist.org/observations/415510967",
+    "licence": "cc-by",
+    "attribution": "(c) WATANABE Hitoshi 渡辺仁, some rights reserved (CC BY)",
+    "source_sha256": "6ab6fb84f493203b55b04a06e059fa69793ad9dfb654d59569b1f7c932fe8be9",
+    "test_id": "OC-4-08"
+  },
+  {
+    "species": "spotted_dove",
+    "photo_id": 765099703,
+    "source_url": "https://www.inaturalist.org/photos/765099703",
+    "observation_url": "https://www.inaturalist.org/observations/415499845",
+    "licence": "cc-by-nc",
+    "attribution": "(c) Jeff Giddins, some rights reserved (CC BY-NC)",
+    "source_sha256": "8306fa6d19abb6b344dcde3d7f34eba272a48ef750eb258c08561d634f27857b",
+    "test_id": "OC-4-09"
+  },
+  {
+    "species": "spotted_dove",
+    "photo_id": 764947109,
+    "source_url": "https://www.inaturalist.org/photos/764947109",
+    "observation_url": "https://www.inaturalist.org/observations/415425684",
+    "licence": "cc-by-nc",
+    "attribution": "(c) owlice, some rights reserved (CC BY-NC)",
+    "source_sha256": "cebde23e5428b1b30ee1a60e587eb66e92d87f4f503f57d643fe301a5127ecb5",
+    "test_id": "OC-4-10"
+  },
+  {
+    "species": "spotted_dove",
+    "photo_id": 764877905,
+    "source_url": "https://www.inaturalist.org/photos/764877905",
+    "observation_url": "https://www.inaturalist.org/observations/415389056",
+    "licence": "cc-by-nc",
+    "attribution": "(c) mikeburchett, some rights reserved (CC BY-NC)",
+    "source_sha256": "f05269098c4a785f9a41fd02df6d98895380e1aefa3e466760c7343cb261d5e4",
+    "test_id": "OC-4-11"
+  },
+  {
+    "species": "spotted_dove",
+    "photo_id": 764873946,
+    "source_url": "https://www.inaturalist.org/photos/764873946",
+    "observation_url": "https://www.inaturalist.org/observations/415386435",
+    "licence": "cc-by-nc",
+    "attribution": "(c) fabrizio_reginato, some rights reserved (CC BY-NC)",
+    "source_sha256": "7710b970e61d76d787c14ecf57e974843e07cabe8884a8031f9f1f8fee057e95",
+    "test_id": "OC-4-12"
+  },
+  {
+    "species": "spotted_dove",
+    "photo_id": 764847930,
+    "source_url": "https://www.inaturalist.org/photos/764847930",
+    "observation_url": "https://www.inaturalist.org/observations/415374601",
+    "licence": "cc-by-nc",
+    "attribution": "(c) encamartin, some rights reserved (CC BY-NC)",
+    "source_sha256": "9ed037be168c48e3950f5fdb107ef0c1bfab7c7279fd804724b1ee6ecbf4fa67",
+    "test_id": "OC-4-13"
+  },
+  {
+    "species": "spotted_dove",
+    "photo_id": 764697135,
+    "source_url": "https://www.inaturalist.org/photos/764697135",
+    "observation_url": "https://www.inaturalist.org/observations/415301935",
+    "licence": "cc-by-nc",
+    "attribution": "(c) bushluver, some rights reserved (CC BY-NC)",
+    "source_sha256": "5d2e502484c3e28b06d7b1b8bbca42c8c69d4226a7c4aaca507a1de7780f0910",
+    "test_id": "OC-4-14"
+  },
+  {
+    "species": "spotted_dove",
+    "photo_id": 764615615,
+    "source_url": "https://www.inaturalist.org/photos/764615615",
+    "observation_url": "https://www.inaturalist.org/observations/415259763",
+    "licence": "cc-by-nc",
+    "attribution": "(c) skoomen, some rights reserved (CC BY-NC)",
+    "source_sha256": "0dd665b03050b64df6e9f2d3b07d6bb1e8bfeb118067e1f8b44d425439d1cd74",
+    "test_id": "OC-4-15"
+  },
+  {
+    "species": "spotted_dove",
+    "photo_id": 764579120,
+    "source_url": "https://www.inaturalist.org/photos/764579120",
+    "observation_url": "https://www.inaturalist.org/observations/415242002",
+    "licence": "cc-by-nc",
+    "attribution": "(c) marielaurenceo, some rights reserved (CC BY-NC)",
+    "source_sha256": "ada6fcdd65e51fa350306f488f084c1fec1dd65b699a3cca43e26b4cde23cd85",
+    "test_id": "OC-4-16"
+  },
+  {
+    "species": "spotted_dove",
+    "photo_id": 764582179,
+    "source_url": "https://www.inaturalist.org/photos/764582179",
+    "observation_url": "https://www.inaturalist.org/observations/415241849",
+    "licence": "cc-by-nc",
+    "attribution": "(c) Kristina Cecilie Larsen, some rights reserved (CC BY-NC)",
+    "source_sha256": "6087159c2a32a7d6b891cfbdd1b75259ed2b60d4f1817d6cc470c0c19058c123",
+    "test_id": "OC-4-17"
+  },
+  {
+    "species": "spotted_dove",
+    "photo_id": 764539960,
+    "source_url": "https://www.inaturalist.org/photos/764539960",
+    "observation_url": "https://www.inaturalist.org/observations/415220982",
+    "licence": "cc-by-nc",
+    "attribution": "(c) lava_chen, some rights reserved (CC BY-NC)",
+    "source_sha256": "d49813ec26065c2db3328e2416b0e679a92960a6126f1d89de5f4254a6ee9568",
+    "test_id": "OC-4-18"
+  },
+  {
+    "species": "spotted_dove",
+    "photo_id": 764869579,
+    "source_url": "https://www.inaturalist.org/photos/764869579",
+    "observation_url": "https://www.inaturalist.org/observations/415384642",
+    "licence": "cc-by-nc",
+    "attribution": "(c) Gable, some rights reserved (CC BY-NC)",
+    "source_sha256": "aa86e728946b30e35ae1042cb60975f6c2439b121183fc333db5abc4e1dadc9c",
+    "test_id": "OC-4-19"
+  },
+  {
+    "species": "spotted_dove",
+    "photo_id": 764475569,
+    "source_url": "https://www.inaturalist.org/photos/764475569",
+    "observation_url": "https://www.inaturalist.org/observations/415190758",
+    "licence": "cc-by-nc",
+    "attribution": "(c) Ha Nguyen, some rights reserved (CC BY-NC)",
+    "source_sha256": "44d0a33a850104ce192d0a334991431edecac649d1890ee5bc654b10cb252487",
+    "test_id": "OC-4-20"
+  }
+]

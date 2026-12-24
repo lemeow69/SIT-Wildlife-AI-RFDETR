@@ -1,0 +1,793 @@
+[
+  {
+    "file_name": "P_00009564.jpg",
+    "source_sha256": "0936905302fe676193008c6c2efb9d75345724ef5bb68fb193c609c25e90263e",
+    "kind": "positive",
+    "species": "clouded_monitor",
+    "group_id": "sg_683f4edb7391ff85"
+  },
+  {
+    "file_name": "P_00009569.jpg",
+    "source_sha256": "8718e3c2a99834a728b648ca9d8b17b242907f120614ec11f5f618598e4f1345",
+    "kind": "positive",
+    "species": "common_emerald_dove",
+    "group_id": "sg_7dc850d5b22bcb9d"
+  },
+  {
+    "file_name": "P_00009674.jpg",
+    "source_sha256": "5b824ed01c6d155726aa05a99c2e20a80dd2378e90146187d30d391c07d3f89a",
+    "kind": "positive",
+    "species": "clouded_monitor",
+    "group_id": "sg_b067b578af839a1d"
+  },
+  {
+    "file_name": "P_00009677.jpg",
+    "source_sha256": "cfb1c43bcc9d568e355bb55bdd2438b8ac3a9810b00eb82f5fe51776f3ee5064",
+    "kind": "positive",
+    "species": "clouded_monitor",
+    "group_id": "sg_ee1ce93146ec7804"
+  },
+  {
+    "file_name": "P_00009689.jpg",
+    "source_sha256": "5c13d2b1228aeb93ecb4ed0ebae5a49e179d5df80e88da1e56ee8b438dafde7a",
+    "kind": "positive",
+    "species": "common_emerald_dove",
+    "group_id": "sg_f3b94e7df7e43320"
+  },
+  {
+    "file_name": "P_00009707.jpg",
+    "source_sha256": "f3edcaa333427942cdf85d43478953829aa263055fead743e63491c34149b974",
+    "kind": "positive",
+    "species": "common_emerald_dove",
+    "group_id": "sg_66545105ff9834cd"
+  },
+  {
+    "file_name": "P_00009720.jpg",
+    "source_sha256": "7949b869e471123a6fe9e1e6fccf779b6606cf389b5f473fed3c78118d4aa858",
+    "kind": "positive",
+    "species": "white_crested_laughingthrush",
+    "group_id": "sg_c8a92bffcbff94d9"
+  },
+  {
+    "file_name": "P_00009750.jpg",
+    "source_sha256": "0defa8a1e96f3791988be91c86cd9c4d8d98040e9603b72f7c5adaa5f77c2573",
+    "kind": "positive",
+    "species": "spotted_dove",
+    "group_id": "sg_ea14d6a09044bb69"
+  },
+  {
+    "file_name": "P_00009756.jpg",
+    "source_sha256": "9ab439db79061a727e610ec9a40cb6935412be31934bd06cac43b482f38d6e2e",
+    "kind": "positive",
+    "species": "spotted_dove",
+    "group_id": "sg_cf9b232520d50021"
+  },
+  {
+    "file_name": "P_00009765.jpg",
+    "source_sha256": "1c39ef74df177d6c07bc215883a5f10ef3ceea4d53e237ef9623fb1efbd07e33",
+    "kind": "positive",
+    "species": "spotted_dove",
+    "group_id": "sg_0833b96868edc5c4"
+  },
+  {
+    "file_name": "P_00009795.jpg",
+    "source_sha256": "8356fab1d7adf3cb1be32221428809f1c94ffd82bfaa9b62a8404712aac13904",
+    "kind": "positive",
+    "species": "spotted_dove",
+    "group_id": "sg_fa11fb5c92ae608f"
+  },
+  {
+    "file_name": "P_00009851.jpg",
+    "source_sha256": "9e6906ee1c20b561806bca6133e8a2d8044102b740d3361b6f7cf5cbfcae6c99",
+    "kind": "positive",
+    "species": "spotted_dove",
+    "group_id": "sg_35d14974c95f3be3"
+  },
+  {
+    "file_name": "P_00009858.jpg",
+    "source_sha256": "62a60371701aefa5a2b07cc2134efa60bce5a39817ecfdd4ed20c9274a84605f",
+    "kind": "positive",
+    "species": "spotted_dove",
+    "group_id": "sg_d60a84e3eba02c78"
+  },
+  {
+    "file_name": "P_00009898.jpg",
+    "source_sha256": "8a91e4a3e0a333b0c27a5c55063e578f8d9679d9c4143834ac7d4a9c9056d1c0",
+    "kind": "positive",
+    "species": "spotted_dove",
+    "group_id": "sg_f7830ab8ac9d5eba"
+  },
+  {
+    "file_name": "P_00009903.jpg",
+    "source_sha256": "e5a4a7b7da574297589b534569a517c9855c22f65f8c7149c361307994ae42f0",
+    "kind": "positive",
+    "species": "spotted_dove",
+    "group_id": "sg_c11b1d51804a30c9"
+  },
+  {
+    "file_name": "P_00009947.jpg",
+    "source_sha256": "4713b8e103db86706242ec5b031b90bec4f70d8f5418790ed4c66698ce120c4b",
+    "kind": "positive",
+    "species": "white_crested_laughingthrush",
+    "group_id": "sg_f1d7b436f4e082c1"
+  },
+  {
+    "file_name": "P_00009994.jpg",
+    "source_sha256": "9fed1109f8a4583e2dc0c299cf74482abf29cf3233cd0a63820f4ea4fc001fe1",
+    "kind": "positive",
+    "species": "clouded_monitor",
+    "group_id": "sg_99f2ee84faa36b37"
+  },
+  {
+    "file_name": "P_00010001.jpg",
+    "source_sha256": "fe7df15b8f6c236c3725fe8022fababad615b593d130442e21005460c5b4a139",
+    "kind": "positive",
+    "species": "clouded_monitor",
+    "group_id": "sg_4931e9b243d80c01"
+  },
+  {
+    "file_name": "P_00010031.jpg",
+    "source_sha256": "95228568c9a523ad4ff86a49f393ff439a6e75a0f6d8acc57409d1fb7c3ec23b",
+    "kind": "positive",
+    "species": "clouded_monitor",
+    "group_id": "sg_bd38fb4d17eda496"
+  },
+  {
+    "file_name": "P_00010035.jpg",
+    "source_sha256": "b0e06a2dcdc6b2b31c4d03ecc19953a8d5fb02c35e8f261531cb60b436bc2cee",
+    "kind": "positive",
+    "species": "clouded_monitor",
+    "group_id": "sg_7d455946b20e35a0"
+  },
+  {
+    "file_name": "P_00010039.jpg",
+    "source_sha256": "7676ebe73e452a17c63b15ac17de93d8c20df95d7baead4cea97e20900241375",
+    "kind": "positive",
+    "species": "clouded_monitor",
+    "group_id": "sg_c8dfd058871cef94"
+  },
+  {
+    "file_name": "P_00010042.jpg",
+    "source_sha256": "887cc75637a7bba1d677783cde39fb367d6e2b50dea020463f8e80ee9bc8c719",
+    "kind": "positive",
+    "species": "clouded_monitor",
+    "group_id": "sg_685c40565f0b7d1e"
+  },
+  {
+    "file_name": "P_00010046.jpg",
+    "source_sha256": "f8aeb04fbd639611abd05e6b14aff145c981668ca8b470bbad8383be8ec7d109",
+    "kind": "positive",
+    "species": "clouded_monitor",
+    "group_id": "sg_49174d6df2922e45"
+  },
+  {
+    "file_name": "P_00010053.jpg",
+    "source_sha256": "67783a6e698b3d39955d4f2248de977539721ea8c1cca03243a16de634342060",
+    "kind": "positive",
+    "species": "clouded_monitor",
+    "group_id": "sg_7666e839442b976a"
+  },
+  {
+    "file_name": "P_00010069.jpg",
+    "source_sha256": "d3acf20275af72c119d89dd075444916c5744134d3d8bbd02fee9ad7d165116a",
+    "kind": "positive",
+    "species": "clouded_monitor",
+    "group_id": "sg_4fd25fe8fcbe3521"
+  },
+  {
+    "file_name": "P_00010162.jpg",
+    "source_sha256": "fc8bb0feab65368501e19383decce3e48a34f0e54b6916756dc3e0afed2684ec",
+    "kind": "positive",
+    "species": "common_emerald_dove",
+    "group_id": "sg_c3fdc6e25636f918"
+  },
+  {
+    "file_name": "P_00010179.jpg",
+    "source_sha256": "d2c0e3c7b7d4874dc5ef28e1bad3a3c051e582593ad381c60fb82282e9c44585",
+    "kind": "positive",
+    "species": "common_emerald_dove",
+    "group_id": "sg_8d77a0385b417cdd"
+  },
+  {
+    "file_name": "P_00010192.jpg",
+    "source_sha256": "c450d5887b24dda6a44c70acf8fd0c56a05780b95bab2fa197f92edfb26a7a5d",
+    "kind": "positive",
+    "species": "common_emerald_dove",
+    "group_id": "sg_952034917b5b5f87"
+  },
+  {
+    "file_name": "P_00010194.jpg",
+    "source_sha256": "4312de42cb7ebc3d7b5a25c0b7cc6c9fc0fbc1ab658e44e440a42c85f73ec857",
+    "kind": "positive",
+    "species": "common_emerald_dove",
+    "group_id": "sg_7f1e53ac6b6ed70f"
+  },
+  {
+    "file_name": "P_00010206.jpg",
+    "source_sha256": "1f6f43be91398bc7d44811986b81fb78bb97fbcd5968d17f220b17d45a247c21",
+    "kind": "positive",
+    "species": "common_emerald_dove",
+    "group_id": "sg_64e3abddfc0fc0bd"
+  },
+  {
+    "file_name": "P_00010212.jpg",
+    "source_sha256": "fb167484b1379c03fe9a548b4ad057dbdcdb0be300d0dccb3be45aa49dac9ec7",
+    "kind": "positive",
+    "species": "common_emerald_dove",
+    "group_id": "sg_5b814d62c5336169"
+  },
+  {
+    "file_name": "P_00010237.jpg",
+    "source_sha256": "77ef299c0a1b7ca22cd1990fb9e414eb3e063924e64a29f58e78e1640db926f3",
+    "kind": "positive",
+    "species": "common_emerald_dove",
+    "group_id": "sg_d9e44d94474be5c3"
+  },
+  {
+    "file_name": "P_00010252.jpg",
+    "source_sha256": "7a96e0e8ce983b9aa4c0783374c11b79ecef536b05819a500aaf1f3e5c518f8c",
+    "kind": "positive",
+    "species": "common_emerald_dove",
+    "group_id": "sg_e49f4098dbce3f4b"
+  },
+  {
+    "file_name": "P_00010274.jpg",
+    "source_sha256": "970b515f13f751e5d5672d759e3b93e757200a78705314a7636e532f1ae62e75",
+    "kind": "positive",
+    "species": "white_crested_laughingthrush",
+    "group_id": "sg_f32cf16c5c96dde5"
+  },
+  {
+    "file_name": "P_00010296.jpg",
+    "source_sha256": "3a3da860a5598604f46e48b66e32411d703a910ee378878aa8c0c115baba7e8c",
+    "kind": "positive",
+    "species": "white_crested_laughingthrush",
+    "group_id": "sg_d3c02fe3e6fa5c89"
+  },
+  {
+    "file_name": "P_00010320.jpg",
+    "source_sha256": "ad40ec8f0f7cec7b28fe1e58f84c2c29c3268721f2561ab5d8a8df6827ce918f",
+    "kind": "positive",
+    "species": "white_crested_laughingthrush",
+    "group_id": "sg_1ccecd9f58a17e8d"
+  },
+  {
+    "file_name": "P_00010327.jpg",
+    "source_sha256": "c0d2c993a0fe0d46fe34692b2e98dc94a720b1ed77a5353ce179376b0646e0da",
+    "kind": "positive",
+    "species": "white_crested_laughingthrush",
+    "group_id": "sg_243dca6542afd39e"
+  },
+  {
+    "file_name": "P_00010349.jpg",
+    "source_sha256": "54e28ced472ac1bf3b798b4581ad91e067e3655bb773d39109cdcf48deb2f767",
+    "kind": "positive",
+    "species": "white_crested_laughingthrush",
+    "group_id": "sg_14e30910d137ae9c"
+  },
+  {
+    "file_name": "P_00010364.jpg",
+    "source_sha256": "f2ed66dc152a39b0af70887016d412c9d26a8145b83deb1583a914cd314a5112",
+    "kind": "positive",
+    "species": "white_crested_laughingthrush",
+    "group_id": "sg_ce0daccba19cc43d"
+  },
+  {
+    "file_name": "P_00010390.jpg",
+    "source_sha256": "3f2914126073384a4bcb219085cdabe369492afc96aad30abe2568039efe99cf",
+    "kind": "positive",
+    "species": "common_emerald_dove",
+    "group_id": "sg_0285ecd506bbe39b"
+  },
+  {
+    "file_name": "P_00010415.jpg",
+    "source_sha256": "5f9cf7f89b4c328a204240d10fba4e6842adb44d3684dcce6a02585b569f6a70",
+    "kind": "positive",
+    "species": "white_crested_laughingthrush",
+    "group_id": "sg_376d143d42b18b91"
+  },
+  {
+    "file_name": "P_00010433.jpg",
+    "source_sha256": "7d6c2d7de7de178f524af74f9a4900ce65e3b784840bca7908138abf04bc9cdc",
+    "kind": "positive",
+    "species": "spotted_dove",
+    "group_id": "sg_a6d990ba846e236e"
+  },
+  {
+    "file_name": "P_00010437.jpg",
+    "source_sha256": "fccaed14f414b6668cba2127cc356205b63701dd8ba663454c3966fef9bf8487",
+    "kind": "positive",
+    "species": "spotted_dove",
+    "group_id": "sg_c7e9d6729e3234db"
+  },
+  {
+    "file_name": "P_00010438.jpg",
+    "source_sha256": "e7ecbae3ee5ba2d03bfe8d972862032b92c5e0da8b4ad98d8f47d73c78656d14",
+    "kind": "positive",
+    "species": "spotted_dove",
+    "group_id": "sg_56015b7108bead79"
+  },
+  {
+    "file_name": "P_00010443.jpg",
+    "source_sha256": "0e2307b5efb4de2eec7f1222f2c31c62400e93ce490a6f277d18230c3cc508cc",
+    "kind": "positive",
+    "species": "spotted_dove",
+    "group_id": "sg_a8a7105d124e7804"
+  },
+  {
+    "file_name": "P_00010473.jpg",
+    "source_sha256": "f8b493e36cd016e97ecaaa7f339d65aa455271047c250cafc31a5925018a4f34",
+    "kind": "positive",
+    "species": "common_emerald_dove",
+    "group_id": "sg_c45cca3f400d5685"
+  },
+  {
+    "file_name": "P_00010540.jpg",
+    "source_sha256": "cad3a3ccc05d81567e010c94b3c413cb4507c1c2f04ed2cb5095b0e639814750",
+    "kind": "positive",
+    "species": "common_emerald_dove",
+    "group_id": "sg_88d3bb5d02ae6231"
+  },
+  {
+    "file_name": "P_00010541.jpg",
+    "source_sha256": "03013a78117fc3e8d649798b99144010562f82d14354eb62e3efeb2188f52339",
+    "kind": "positive",
+    "species": "common_emerald_dove",
+    "group_id": "sg_8d77a0385b417cdd"
+  },
+  {
+    "file_name": "P_00010561.jpg",
+    "source_sha256": "904378b82771f9b04a043ac905c66906251d653792b297b0192bf64b3b75c6af",
+    "kind": "positive",
+    "species": "common_emerald_dove",
+    "group_id": "sg_8fefb5d56bba1910"
+  },
+  {
+    "file_name": "P_00010562.jpg",
+    "source_sha256": "3fa7f89aabeadfe7eb237d9f19b69347af95495e957def0916888d059b121386",
+    "kind": "positive",
+    "species": "common_emerald_dove",
+    "group_id": "sg_0c46f5cbd3331f53"
+  },
+  {
+    "file_name": "P_00010569.jpg",
+    "source_sha256": "073c9646103cb27642bc58115ec445e8035891c328f27e7de5157f26e1ad0d3a",
+    "kind": "positive",
+    "species": "common_emerald_dove",
+    "group_id": "sg_0ce14a5d0adccbbb"
+  },
+  {
+    "file_name": "P_00010595.jpg",
+    "source_sha256": "e6acae7c6cdd032025c34bd1ac28ca6b1038da2355ff65cdc0fc216bbbbc8e23",
+    "kind": "positive",
+    "species": "common_emerald_dove",
+    "group_id": "sg_458e44d690378f65"
+  },
+  {
+    "file_name": "P_00010620.jpg",
+    "source_sha256": "e5865ce56cb33c34fe0e0d0522a64ec6b184f66060dcdb2b1375834e0b3957c8",
+    "kind": "positive",
+    "species": "white_crested_laughingthrush",
+    "group_id": "sg_e54ce05084342a28"
+  },
+  {
+    "file_name": "P_00010665.jpg",
+    "source_sha256": "bc9d5cfe42658e7bb87f2f61f8f6e3ae35b464d24999b40539a7187923a13117",
+    "kind": "positive",
+    "species": "white_crested_laughingthrush",
+    "group_id": "sg_b4588d2712baf499"
+  },
+  {
+    "file_name": "P_00010671.jpg",
+    "source_sha256": "06710a452edfa96ee9989fa3fde7843ef506582fd0e670baac4458efe48e6ede",
+    "kind": "positive",
+    "species": "white_crested_laughingthrush",
+    "group_id": "sg_b4588d2712baf499"
+  },
+  {
+    "file_name": "P_00010704.jpg",
+    "source_sha256": "92bd9d18e96ab2ffefb27fe2642026498847fd0d0bffb42064421201d2fe698e",
+    "kind": "positive",
+    "species": "white_crested_laughingthrush",
+    "group_id": "sg_1b3310849e096774"
+  },
+  {
+    "file_name": "P_00010706.jpg",
+    "source_sha256": "4f747a2be90f59967fe9c9a70be0cfb24296bc6c9af4888ed71a830c84e67345",
+    "kind": "positive",
+    "species": "white_crested_laughingthrush",
+    "group_id": "sg_90d9f260dc5df4c8"
+  },
+  {
+    "file_name": "P_00010717.jpg",
+    "source_sha256": "cb2c74db76add2224f3e5862dbaf1917b1b0cec3c533c137f5b4a42df6b38a89",
+    "kind": "positive",
+    "species": "white_crested_laughingthrush",
+    "group_id": "sg_1e983439c8e02737"
+  },
+  {
+    "file_name": "P_00010728.jpg",
+    "source_sha256": "1eac290d229c7ae07aaaa4caa60ff4806eb482e0a45b38dd3ba72c397a211611",
+    "kind": "positive",
+    "species": "white_crested_laughingthrush",
+    "group_id": "sg_210111a9782a4807"
+  },
+  {
+    "file_name": "P_00010731.jpg",
+    "source_sha256": "07a063aa003ca83b39cd1e526afd2bbbae17362e471a7a664bc8350401431ab7",
+    "kind": "positive",
+    "species": "white_crested_laughingthrush",
+    "group_id": "sg_8037ff747967da05"
+  },
+  {
+    "file_name": "P_00010752.jpg",
+    "source_sha256": "1c13211e1c55a7cc5570d070b5530775da8782dbf8c00623e2c84b2ae35cc05b",
+    "kind": "positive",
+    "species": "white_crested_laughingthrush",
+    "group_id": "sg_83bd00710cbb3b7c"
+  },
+  {
+    "file_name": "P_00010775.jpg",
+    "source_sha256": "615cf5d6d37bd9cad846dbe7f1d48b54d2d3124e07dd68fc05c0136e717d333f",
+    "kind": "positive",
+    "species": "white_crested_laughingthrush",
+    "group_id": "sg_dd3b249bf91008a3"
+  },
+  {
+    "file_name": "P_00010784.jpg",
+    "source_sha256": "2998ec0c2eda3f77a6718b265648e022ada6dc462465f762c1dca4697d2d23f5",
+    "kind": "positive",
+    "species": "white_crested_laughingthrush",
+    "group_id": "sg_a6bc22fcdaa3bf99"
+  },
+  {
+    "file_name": "P_00010790.jpg",
+    "source_sha256": "96dcd2963476d751fad4ac4160291dbae922730260b1ee383032222dfa761cad",
+    "kind": "positive",
+    "species": "spotted_dove",
+    "group_id": "sg_499626a6aa5350b8"
+  },
+  {
+    "file_name": "cct_590a1122-23d2-11e8-a6a3-ec086b02610b.jpg",
+    "source_sha256": "5b0822f0ee9a214b8dad56d8b850ab75b0eea718f483654a3247b52075255fe4",
+    "kind": "empty_forest",
+    "species": null,
+    "group_id": "sg_84dc8077f3006113"
+  },
+  {
+    "file_name": "commons_27942487.jpg",
+    "source_sha256": "e4129c70b3112bf0686c18619d8627c5f2a418787ce8c00264e2ed4cb4ce7c18",
+    "kind": "empty_forest",
+    "species": null,
+    "group_id": "commons_author_043143807fda174a"
+  },
+  {
+    "file_name": "commons_88958064.jpg",
+    "source_sha256": "9fdaaa1a170de38bd1063c26ea8e14d53288834f243e0945cd5d135d33dca736",
+    "kind": "empty_forest",
+    "species": null,
+    "group_id": "sg_b5dfab401214fa7e"
+  },
+  {
+    "file_name": "inat_356788769.jpg",
+    "source_sha256": "ccd47fc748ed7665ba8b5546080482538fbf824a724b19c9e39fcdb3c0bf21e6",
+    "kind": "positive",
+    "species": "clouded_monitor",
+    "group_id": "sg_8f301972fe098a9e"
+  },
+  {
+    "file_name": "inat_442290545.jpg",
+    "source_sha256": "c18fa3f1e0921eaa66b9313ddb7a4fe217fb3d583d5c843fa5dc2c3e7c79d688",
+    "kind": "positive",
+    "species": "spotted_dove",
+    "group_id": "sg_e707636444e63a93"
+  },
+  {
+    "file_name": "inat_505149108.jpg",
+    "source_sha256": "296aed730cad929a34ef06bd3daaf2efb069a2e577e4be2c8152c01b75b19e5b",
+    "kind": "positive",
+    "species": "clouded_monitor",
+    "group_id": "sg_6fef42236d2e593e"
+  },
+  {
+    "file_name": "inat_507088923.jpg",
+    "source_sha256": "39b44171d86257d1b9b191b2a584d00cf6905c78c5d9096eb9368819b64f3ebe",
+    "kind": "positive",
+    "species": "clouded_monitor",
+    "group_id": "sg_324c1374e4edfc06"
+  },
+  {
+    "file_name": "inat_524779778.jpg",
+    "source_sha256": "c08e12648d54b45bb6504f660520ea0308e38420bc87fcab410ad85d900cc2e9",
+    "kind": "positive",
+    "species": "clouded_monitor",
+    "group_id": "sg_dd807095cf9a6b9f"
+  },
+  {
+    "file_name": "inat_526541167.jpg",
+    "source_sha256": "50b2a698c0c23d3c5d87c92e8df8a9d762adb25c91a56679b50d269fbbb7fc44",
+    "kind": "positive",
+    "species": "clouded_monitor",
+    "group_id": "sg_bd6786b41c5c5c3f"
+  },
+  {
+    "file_name": "inat_530322170.jpg",
+    "source_sha256": "ff66baeb0a3133d7f04f7df8c05c50e919bb8877d9b942c2c3f2ed8f2349d233",
+    "kind": "positive",
+    "species": "clouded_monitor",
+    "group_id": "sg_971df0079bb267c5"
+  },
+  {
+    "file_name": "inat_537431839.jpg",
+    "source_sha256": "d3f45c3708e7c2253dce9742781a7ce2abe0764cb1401324c2c967a99cf68559",
+    "kind": "positive",
+    "species": "clouded_monitor",
+    "group_id": "sg_0479abb53acd11ec"
+  },
+  {
+    "file_name": "inat_539311362.jpg",
+    "source_sha256": "7b76224729a2e0a082f1e5c9179fc027ee90fb0742d1081f7d9007696356f6ed",
+    "kind": "positive",
+    "species": "clouded_monitor",
+    "group_id": "sg_3f950ff6f56c3b97"
+  },
+  {
+    "file_name": "inat_585251605.jpg",
+    "source_sha256": "9a42958bfe3b06039037824164bdc37122dffcc8ed64852a583d84607c0b7104",
+    "kind": "positive",
+    "species": "clouded_monitor",
+    "group_id": "sg_0e536759714a361e"
+  },
+  {
+    "file_name": "inat_591904015.jpg",
+    "source_sha256": "29b0e7c6933296dada8853255c10c957af8728ebad1c6d2c72920bcfa7e0ba5c",
+    "kind": "positive",
+    "species": "clouded_monitor",
+    "group_id": "sg_084031aedaa6a6be"
+  },
+  {
+    "file_name": "inat_593025249.jpg",
+    "source_sha256": "0199d59bb2393fec8979818cd681a097973cf4e3cd35e34dccb734d9be26723d",
+    "kind": "positive",
+    "species": "white_crested_laughingthrush",
+    "group_id": "sg_0bef5babca1bb031"
+  },
+  {
+    "file_name": "inat_609926228.jpg",
+    "source_sha256": "85609a3249e5a1af54e9cdff8feb1e78edd83a4a700d5fadf2c96a0371a2530b",
+    "kind": "positive",
+    "species": "clouded_monitor",
+    "group_id": "sg_356cce63612e9a3e"
+  },
+  {
+    "file_name": "inat_614585559.jpg",
+    "source_sha256": "7199d4529b1bd13c5dab57b681b25a1bcb7f883be301f135ea4273a69a72b695",
+    "kind": "positive",
+    "species": "clouded_monitor",
+    "group_id": "sg_2b1303575617868d"
+  },
+  {
+    "file_name": "inat_619773955.jpg",
+    "source_sha256": "1018dab3f49fdfb05454d23d6e2eb3ea789eb6c965abfbb93dfb2cba19b25c34",
+    "kind": "positive",
+    "species": "white_crested_laughingthrush",
+    "group_id": "sg_c718bc7a228232ee"
+  },
+  {
+    "file_name": "inat_620256144.jpg",
+    "source_sha256": "2b01182a4f710a58c6ef457e991440d903337d5d33664e67cc8d84ee90f5dfc9",
+    "kind": "positive",
+    "species": "common_emerald_dove",
+    "group_id": "sg_c95c36b187eb14d8"
+  },
+  {
+    "file_name": "inat_620755990.jpg",
+    "source_sha256": "804408108aa9327dbf3de9f3cb3e8d52d221ecd9ad0a0d72c540365808c5de1c",
+    "kind": "positive",
+    "species": "white_crested_laughingthrush",
+    "group_id": "sg_6e49dee4dee6c523"
+  },
+  {
+    "file_name": "inat_622060302.jpg",
+    "source_sha256": "fdcad1dbc9abb12225d51882d57a61993aea832e61d529c716255d77cded18ca",
+    "kind": "positive",
+    "species": "white_crested_laughingthrush",
+    "group_id": "sg_2c04fb7c476c676c"
+  },
+  {
+    "file_name": "inat_625595636.jpg",
+    "source_sha256": "6d4bd95a77dbb48f508d8bf063dbfa95858b210655ef836a8126007b940186fa",
+    "kind": "positive",
+    "species": "white_crested_laughingthrush",
+    "group_id": "sg_9d63e948341631c2"
+  },
+  {
+    "file_name": "inat_625648055.jpg",
+    "source_sha256": "59ba3d20a1e448d57849765a3804cc9ecb1c4985000025d6ec9a85e77a9843cb",
+    "kind": "positive",
+    "species": "clouded_monitor",
+    "group_id": "sg_b95338a26bbc6fdd"
+  },
+  {
+    "file_name": "inat_673236935.jpg",
+    "source_sha256": "146f9e5bee4b36580b9da1c7cf1fff2d4bda150253baeb33d4301231a3784b0b",
+    "kind": "positive",
+    "species": "common_emerald_dove",
+    "group_id": "sg_fe19b962ad1f8e17"
+  },
+  {
+    "file_name": "inat_685615477.jpg",
+    "source_sha256": "214813ee615d6038714a7536202aec3fd44dc81d566719384345ee191aeb8b96",
+    "kind": "positive",
+    "species": "common_emerald_dove",
+    "group_id": "sg_ebfff3407a13e3a0"
+  },
+  {
+    "file_name": "inat_695674358.jpg",
+    "source_sha256": "28c611df18f9abf5aec1507e3785860113e042a6508e76663ece846b8a3c248d",
+    "kind": "positive",
+    "species": "common_emerald_dove",
+    "group_id": "sg_8fd04a788bfc3304"
+  },
+  {
+    "file_name": "inat_699076801.jpg",
+    "source_sha256": "a9b0aab3b9960f56534ed6f9e1f3ca62bff0b23cd2fb1954a3c22ce24a8c9afa",
+    "kind": "positive",
+    "species": "common_emerald_dove",
+    "group_id": "sg_f4fb3ec4fe2a304c"
+  },
+  {
+    "file_name": "inat_701355117.jpg",
+    "source_sha256": "16c944aab7ba8de4d0e47b62e9ccadd7e1ce6d8b753e01ab6218bb934db13dd9",
+    "kind": "positive",
+    "species": "common_emerald_dove",
+    "group_id": "sg_01bc249a9708983d"
+  },
+  {
+    "file_name": "inat_714516097.jpg",
+    "source_sha256": "5ff774aebe83d2bb14054acc5515dfefdea69568bb282b8662e1b4ac1579f3c1",
+    "kind": "empty_forest",
+    "species": null,
+    "group_id": "inat_observer_flyww"
+  },
+  {
+    "file_name": "inat_720453422.jpg",
+    "source_sha256": "65ac6d484aa4d073437279752d87931acb1d1c2e316bbe5affcaca305bddb81f",
+    "kind": "non_target_animal",
+    "species": null,
+    "group_id": "sg_dab16564ac3475cd"
+  },
+  {
+    "file_name": "inat_753202342.jpg",
+    "source_sha256": "b8aa8b632e9228d7a038fa98ccf77dc3dfc18905b611a1c59e799be497e86038",
+    "kind": "positive",
+    "species": "spotted_dove",
+    "group_id": "sg_06a447d729c106cb"
+  },
+  {
+    "file_name": "inat_754538414.jpg",
+    "source_sha256": "d9aa4263b76e51e68e7c119ca5f3af5cfd1ca2e67a593c2dd80a017f015380a3",
+    "kind": "positive",
+    "species": "spotted_dove",
+    "group_id": "sg_7a861292793e514d"
+  },
+  {
+    "file_name": "inat_754912545.jpg",
+    "source_sha256": "b76048bf9c4fa95b84ce3adc3c2875285c9dbe5c8bdd559828639885bae72977",
+    "kind": "positive",
+    "species": "spotted_dove",
+    "group_id": "sg_75c928bfaff1fc5a"
+  },
+  {
+    "file_name": "inat_755405362.jpg",
+    "source_sha256": "04135e77ae2cd65c06b1b20c6d0b6bf251761d294dcad379169bf1adf4b5d752",
+    "kind": "positive",
+    "species": "spotted_dove",
+    "group_id": "sg_45712be63a419436"
+  },
+  {
+    "file_name": "inat_755903435.jpg",
+    "source_sha256": "1798d723dc9aae34f173e2353d359e6661330a35a02fc10ecd5f5ade36e1965e",
+    "kind": "positive",
+    "species": "spotted_dove",
+    "group_id": "sg_17285a194ec0eda8"
+  },
+  {
+    "file_name": "inat_756787844.jpg",
+    "source_sha256": "8ee6fa3f6c708cd6db8d09e2eb53d1c7a70fe1a1018c7fe43fe264bafe218302",
+    "kind": "positive",
+    "species": "spotted_dove",
+    "group_id": "sg_f9eee9144b24ac2f"
+  },
+  {
+    "file_name": "inat_757903614.jpg",
+    "source_sha256": "05aab7d7f3cef657af5fc026be7eb5a7c6c56fc936337a51910cdca0b3536fff",
+    "kind": "positive",
+    "species": "spotted_dove",
+    "group_id": "sg_4e68fa075d792a97"
+  },
+  {
+    "file_name": "inat_758234963.jpg",
+    "source_sha256": "bad9394ed24c632965278b4bd3fd112d734cca5292b34a414dd52d9bfe623713",
+    "kind": "non_target_animal",
+    "species": null,
+    "group_id": "sg_dab16564ac3475cd"
+  },
+  {
+    "file_name": "inat_758248773.jpg",
+    "source_sha256": "b0e399d72dcb9be25e019f46eca79827c7204e1704d0a75b5fd60e8e82ef785f",
+    "kind": "positive",
+    "species": "spotted_dove",
+    "group_id": "sg_0bb574cc19570f4d"
+  },
+  {
+    "file_name": "inat_758654977.jpg",
+    "source_sha256": "1692e951d914439f6f2b05b859543a7396750a5e8676ecae61a381a459ab08c2",
+    "kind": "positive",
+    "species": "spotted_dove",
+    "group_id": "sg_8ed1085c1d01fae9"
+  },
+  {
+    "file_name": "inat_759207209.jpg",
+    "source_sha256": "8cb026b6e5733656f9b63e1c35192960909a6dda0ef62849f4fbb27e1de8d919",
+    "kind": "positive",
+    "species": "spotted_dove",
+    "group_id": "sg_e15c38f5112ec853"
+  },
+  {
+    "file_name": "inat_759452010.jpg",
+    "source_sha256": "3560cff4f1b2ce27cf4b8378751cda490564ef4bcaac6a9b12f28ef309038d06",
+    "kind": "positive",
+    "species": "spotted_dove",
+    "group_id": "sg_4d4a885cf5799cda"
+  },
+  {
+    "file_name": "swg_0072e3bc06df697b.jpg",
+    "source_sha256": "335e7ae7611c0948236d0cc377793bc53d4759807e78c67df17130f7984945f7",
+    "kind": "empty_forest",
+    "species": null,
+    "group_id": "sg_f0b86a6c9a3e88fc"
+  },
+  {
+    "file_name": "swg_00aa74b0f7dfafc2.jpg",
+    "source_sha256": "f0412ff636158017ece8539fd9d32087092c604bc2b41851ef7b7d6e55cab490",
+    "kind": "empty_forest",
+    "species": null,
+    "group_id": "swg_station_loc_0167"
+  },
+  {
+    "file_name": "swg_00d5256823393b78.jpg",
+    "source_sha256": "0a00a6f9b97e042213fbf1ef1c60a8385f1a112a0419dc04d65d91750898f579",
+    "kind": "empty_forest",
+    "species": null,
+    "group_id": "swg_station_loc_0040"
+  },
+  {
+    "file_name": "swg_01da7990d3248acd.jpg",
+    "source_sha256": "b6542e7ca575260e7ec5ab630568ab6b8b2485d37bee8b31fa58cbc0dfc0cb0d",
+    "kind": "empty_forest",
+    "species": null,
+    "group_id": "sg_051da15d5688951f"
+  },
+  {
+    "file_name": "swg_029e0b0a4657a29c.jpg",
+    "source_sha256": "880b914fb93fa01e8830a243f73b7710eb274080ebc04ffa6bda321027407618",
+    "kind": "empty_forest",
+    "species": null,
+    "group_id": "swg_station_loc_0768"
+  },
+  {
+    "file_name": "swg_03560d4a1df1dea5.jpg",
+    "source_sha256": "22d488e72ee1df527866a1c0b8c4133243b2456adccda02cb5204503693957d8",
+    "kind": "empty_forest",
+    "species": null,
+    "group_id": "swg_station_loc_0755"
+  },
+  {
+    "file_name": "swg_05edce86fe2e68ad.jpg",
+    "source_sha256": "5ed7aca49803afc6f01c74f928ddf4b5a496ae762f5db45dc341fac00319a6be",
+    "kind": "empty_forest",
+    "species": null,
+    "group_id": "swg_station_loc_0059"
+  }
+]
