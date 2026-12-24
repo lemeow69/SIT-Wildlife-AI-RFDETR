@@ -1,0 +1,133 @@
+{
+  "status": "passed",
+  "executed_at": "2026-11-18T12:16:32.567732+08:00",
+  "execution_device": "local CPU",
+  "rfdetr": "1.11.2",
+  "torch": "2.15.0",
+  "torchvision": "0.29.2",
+  "albumentations": "2.0.8",
+  "prepared_files_sha256": "2fcdf8e233a5b80709896e5abf9166f0af6ef1e947ad3dc6f7bfd741a3ec1fe4",
+  "train_config": {
+    "aug_config": {
+      "HorizontalFlip": {
+        "p": 0.5
+      },
+      "RandomBrightnessContrast": {
+        "brightness_limit": 0.1,
+        "contrast_limit": 0.1,
+        "p": 0.3
+      }
+    },
+    "augmentation_backend": "cpu",
+    "multi_scale": false,
+    "expanded_scales": false,
+    "scale_jitter": false,
+    "square_resize_div_64": true
+  },
+  "results": {
+    "Small 400": {
+      "train": {
+        "unique_images": 1796,
+        "image_kinds": {
+          "positive": 1600,
+          "empty_forest": 180,
+          "non_target_animal": 16
+        },
+        "images_returned_with_sampler_padding": 1808,
+        "sampler_padding_repeated_images": 12,
+        "zero_box_forest_images": 180,
+        "zero_box_non_target_images": 16,
+        "maximum_box_coordinate_error_pixels": 9.812123880692525e-05,
+        "all_image_ids_seen": true,
+        "all_categories_correct": true,
+        "all_images_640_square": true
+      },
+      "valid": {
+        "unique_images": 224,
+        "image_kinds": {
+          "positive": 200,
+          "empty_forest": 22,
+          "non_target_animal": 2
+        },
+        "images_returned_with_sampler_padding": 224,
+        "sampler_padding_repeated_images": 0,
+        "zero_box_forest_images": 22,
+        "zero_box_non_target_images": 2,
+        "maximum_box_coordinate_error_pixels": 6.996093748057319e-05,
+        "all_image_ids_seen": true,
+        "all_categories_correct": true,
+        "all_images_640_square": true
+      },
+      "test": {
+        "unique_images": 224,
+        "image_kinds": {
+          "positive": 200,
+          "empty_forest": 22,
+          "non_target_animal": 2
+        },
+        "images_returned_with_sampler_padding": 224,
+        "sampler_padding_repeated_images": 0,
+        "zero_box_forest_images": 22,
+        "zero_box_non_target_images": 2,
+        "maximum_box_coordinate_error_pixels": 7.42187500009095e-05,
+        "all_image_ids_seen": true,
+        "all_categories_correct": true,
+        "all_images_640_square": true
+      }
+    },
+    "Medium 400": {
+      "train": {
+        "unique_images": 1796,
+        "image_kinds": {
+          "positive": 1600,
+          "empty_forest": 180,
+          "non_target_animal": 16
+        },
+        "images_returned_with_sampler_padding": 1808,
+        "sampler_padding_repeated_images": 12,
+        "zero_box_forest_images": 180,
+        "zero_box_non_target_images": 16,
+        "maximum_box_coordinate_error_pixels": 9.812123880692525e-05,
+        "all_image_ids_seen": true,
+        "all_categories_correct": true,
+        "all_images_640_square": true
+      },
+      "valid": {
+        "unique_images": 224,
+        "image_kinds": {
+          "positive": 200,
+          "empty_forest": 22,
+          "non_target_animal": 2
+        },
+        "images_returned_with_sampler_padding": 224,
+        "sampler_padding_repeated_images": 0,
+        "zero_box_forest_images": 22,
+        "zero_box_non_target_images": 2,
+        "maximum_box_coordinate_error_pixels": 6.996093748057319e-05,
+        "all_image_ids_seen": true,
+        "all_categories_correct": true,
+        "all_images_640_square": true
+      },
+      "test": {
+        "unique_images": 224,
+        "image_kinds": {
+          "positive": 200,
+          "empty_forest": 22,
+          "non_target_animal": 2
+        },
+        "images_returned_with_sampler_padding": 224,
+        "sampler_padding_repeated_images": 0,
+        "zero_box_forest_images": 22,
+        "zero_box_non_target_images": 2,
+        "maximum_box_coordinate_error_pixels": 7.42187500009095e-05,
+        "all_image_ids_seen": true,
+        "all_categories_correct": true,
+        "all_images_640_square": true
+      }
+    }
+  },
+  "all_110_approved_forests_preserved": true,
+  "occlusion_photos_excluded": 16,
+  "training_started": false,
+  "model_inference_run": false
+}

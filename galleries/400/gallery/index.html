@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Phase 2 400 · Wildlife image gallery</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --page: light-dark(#f4f5f0, #18211c);
+    --surface: light-dark(#fff, #232e28);
+    --ink: light-dark(#1b2b23, #eef5ef);
+    --muted: light-dark(#4d6255, #b7cbbd);
+    --line: light-dark(#cad6cc, #4e6055);
+    --green: light-dark(#245c43, #a2d5b5);
+    --green-ink: light-dark(#fff, #172c20);
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--page); color: var(--ink); font: 1rem/1.45 system-ui, sans-serif; }
+  main { max-width: 1320px; margin: auto; padding: clamp(1rem, 4vw, 3.5rem); }
+  h1 { margin: 0; font: 600 clamp(1.9rem, 5vw, 3.5rem)/1.12 Georgia, serif; letter-spacing: -.025em; }
+  header p { margin: .55rem 0 1.5rem; color: var(--muted); }
+  .filters, .paging, .viewer-actions { display: flex; gap: .65rem; align-items: end; flex-wrap: wrap; }
+  .filters { border-block: 1px solid var(--line); padding-block: .9rem; }
+  .filters label { display: grid; gap: .25rem; font-size: .84rem; font-weight: 600; }
+  select, button { font: inherit; color: inherit; background: var(--surface); border: 1px solid var(--line); border-radius: .42rem; padding: .42rem .65rem; }
+  button { cursor: pointer; }
+  button:disabled { cursor: default; opacity: .48; }
+  button:focus-visible, select:focus-visible, input:focus-visible { outline: 2px solid var(--green); outline-offset: 3px; }
+  .filters .box-toggle { display: flex; align-items: center; gap: .45rem; min-height: 2.25rem; }
+  .box-toggle input { accent-color: var(--green); width: 1rem; height: 1rem; }
+  .paging { justify-content: space-between; align-items: center; padding: .85rem 0; }
+  .paging[hidden] { display: none; }
+  .paging span { color: var(--muted); font-size: .9rem; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(152px, 100%), 1fr)); gap: .9rem; }
+  .tile { min-width: 0; padding: 0; overflow: hidden; text-align: left; }
+  .tile:hover { border-color: var(--green); }
+  .photo { position: relative; display: block; aspect-ratio: 1; background: #0c100e; }
+  .photo img, .photo svg { display: block; width: 100%; height: 100%; }
+  .photo img { object-fit: contain; }
+  .photo svg { position: absolute; inset: 0; pointer-events: none; }
+  .photo rect { fill: none; stroke: #83ffab; stroke-width: 2px; vector-effect: non-scaling-stroke; }
+  .hide-boxes svg { display: none; }
+  .caption { display: grid; gap: .12rem; padding: .55rem .6rem .65rem; font-size: .83rem; }
+  .caption small, .photo-id { color: var(--muted); overflow-wrap: anywhere; }
+  .split-overview { margin-bottom: 1rem; }
+  .split-overview summary { cursor: pointer; font-weight: 600; }
+  .split-overview table { border-collapse: collapse; margin-top: .65rem; }
+  .split-overview caption { text-align: left; }
+  .split-overview th, .split-overview td { padding: .3rem .65rem; border-bottom: 1px solid var(--line); text-align: right; }
+  .split-overview th:first-child { text-align: left; }
+  .split-overview a { color: var(--green); }
+  dialog { color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: .6rem; width: min(94vw, 680px); max-height: 94vh; padding: .9rem; }
+  dialog::backdrop { background: #06120cbb; }
+  .viewer-actions { justify-content: space-between; align-items: center; margin-bottom: .65rem; }
+  #viewer-photo .photo { width: min(100%, 66vh); margin: auto; }
+  #photo-name { font-weight: 650; margin: .5rem 0 .15rem; }
+  #photo-meta { color: var(--muted); font-size: .9rem; margin: 0; overflow-wrap: anywhere; }
+  #close { background: var(--green); color: var(--green-ink); border-color: var(--green); }
+  @media (max-width: 480px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Phase 2 400 gallery — As used for training</h1><a href="../originals/index.html">Switch between originals and saved variants</a>
+    <p>2,244 photos · 1,796 training · 224 validation · 224 test</p>
+    <p>Green boxes show target labels. Empty forest and non-target photos have zero target boxes.</p>
+    <p><a href="../augmentation_review/index.html">Original, before-training and during-training augmentation previews</a></p>
+    <details class="split-overview"><summary>Split counts and test sets</summary>
+      <table><caption>Photos by subject and split</caption><thead><tr><th>Subject</th><th>Training</th><th>Validation</th><th>Test</th></tr></thead>
+      <tbody><tr><th scope="row">Clouded monitor</th><td>400</td><td>50</td><td>50</td></tr><tr><th scope="row">Common emerald dove</th><td>400</td><td>50</td><td>50</td></tr><tr><th scope="row">White-crested laughingthrush</th><td>400</td><td>50</td><td>50</td></tr><tr><th scope="row">Spotted dove</th><td>400</td><td>50</td><td>50</td></tr><tr><th scope="row">Empty forest</th><td>180</td><td>22</td><td>22</td></tr><tr><th scope="row">Non-target animal</th><td>16</td><td>2</td><td>2</td></tr></tbody></table>
+      <p>The shared 200-photo Phase 1 test set is included unchanged. The challenge test also includes the forest and non-target test photos. The <a href="../../occlusion/index.html">80-photo occlusion set</a> is separate.</p>
+    </details>
+  </header>
+  <div class="filters" aria-label="Gallery filters">
+    <label>Split<select id="split"><option value="">All splits</option><option value="train">Training</option><option value="valid">Validation</option><option value="test">Test</option></select></label>
+    <label>Subject<select id="subject"><option value="">All subjects</option></select></label>
+    <label>Lighting<select id="lighting"><option value="">All lighting</option><option value="night">Night or flash appearance</option><option value="dim">Dim colour</option><option value="day">Day-like colour</option></select></label>
+    <label>Photo set<select id="selection"><option value="">All photos</option><option value="baseline">Shared 200-photo test</option><option value="new">New forest photos</option></select></label>
+    <label class="box-toggle"><input type="checkbox" id="boxes" checked> Show target boxes</label>
+  </div>
+  <div class="paging"><span id="range" role="status"></span><div><button type="button" id="prev">Previous</button> <button type="button" id="next">Next</button></div></div>
+  <div class="grid" id="photos"></div>
+  <div class="paging" id="bottom"><button type="button" id="back">Previous page</button><button type="button" id="forward">Next page</button></div>
+  <noscript>This gallery needs JavaScript to display the photos.</noscript>
+</main>
+<dialog id="viewer" aria-labelledby="photo-name">
+  <div class="viewer-actions">
+    <div><button type="button" id="earlier">Previous photo</button> <button type="button" id="later">Next photo</button></div>
+    <button type="button" id="close">Close</button>
+  </div>
+  <div id="viewer-photo"></div>
+  <p id="photo-name"></p>
+  <p id="photo-meta"></p>
+</dialog>
+<script src="photos.js"></script>
+<script>
+(() => {
+  const byId = (id) => document.getElementById(id);
+  const splitNames = {train: 'Training', valid: 'Validation', test: 'Test'};
+  const subjects = [
+    ['clouded_monitor', 'Clouded monitor'], ['common_emerald_dove', 'Common emerald dove'],
+    ['white_crested_laughingthrush', 'White-crested laughingthrush'], ['spotted_dove', 'Spotted dove'],
+    ['empty_forest', 'Empty forest'], ['non_target_animal', 'Non-target animal']
+  ];
+  const subjectNames = Object.fromEntries(subjects);
+  const filters = ['split', 'subject', 'lighting', 'selection'].map(byId);
+  const [split, subject, lighting, selection] = filters;
+  for (const [value, name] of subjects) subject.add(new Option(name, value));
+  const photos = byId('photos');
+  const viewer = byId('viewer');
+  const pageSize = 36;
+  const number = new Intl.NumberFormat('en-SG');
+  let filtered = [];
+  let page = 0;
+  let selected = 0;
+  let opener;
+
+  function makePhoto(photo) {
+    const wrapper = document.createElement('span');
+    wrapper.className = 'photo';
+    const img = new Image();
+    img.src = photo.path;
+    img.alt = subjectNames[photo.subject];
+    img.decoding = 'async';
+    wrapper.append(img);
+    if (photo.boxes.length) {
+      const namespace = 'http://www.w3.org/2000/svg';
+      const overlay = document.createElementNS(namespace, 'svg');
+      overlay.setAttribute('viewBox', '0 0 640 640');
+      overlay.setAttribute('aria-hidden', 'true');
+      for (const box of photo.boxes) {
+        const rect = document.createElementNS(namespace, 'rect');
+        ['x', 'y', 'width', 'height'].forEach((key, i) => rect.setAttribute(key, box[i]));
+        overlay.append(rect);
+      }
+      wrapper.append(overlay);
+    }
+    return wrapper;
+  }
+
+  function render() {
+    const start = page * pageSize;
+    const visible = filtered.slice(start, start + pageSize);
+    byId('range').textContent = visible.length
+      ? `${number.format(start + 1)}–${number.format(start + visible.length)} of ${number.format(filtered.length)} photos`
+      : 'No photos match these filters';
+    byId('prev').disabled = byId('back').disabled = page === 0;
+    byId('next').disabled = byId('forward').disabled = start + pageSize >= filtered.length;
+    byId('bottom').hidden = filtered.length <= pageSize;
+    photos.replaceChildren();
+    visible.forEach((photo, index) => {
+      const button = document.createElement('button');
+      button.className = 'tile';
+      button.type = 'button';
+      button.setAttribute('aria-label', `${subjectNames[photo.subject]}, ${splitNames[photo.split]}, ${photo.id}`);
+      const caption = document.createElement('span');
+      caption.className = 'caption';
+      const title = document.createElement('strong');
+      title.textContent = subjectNames[photo.subject];
+      const subtitle = document.createElement('small');
+      subtitle.textContent = splitNames[photo.split] + (photo.lighting === 'night' ? ' · Night or flash' : photo.lighting === 'dim' ? ' · Dim colour' : '');
+      caption.append(title, subtitle);
+      button.append(makePhoto(photo), caption);
+      button.addEventListener('click', () => {
+        opener = button;
+        showPhoto(start + index);
+        viewer.showModal();
+        byId('close').focus();
+      });
+      photos.append(button);
+    });
+  }
+
+  function showPhoto(index) {
+    selected = index;
+    const photo = filtered[index];
+    byId('viewer-photo').replaceChildren(makePhoto(photo));
+    byId('photo-name').textContent = subjectNames[photo.subject];
+    byId('photo-meta').textContent = [
+      splitNames[photo.split], photo.id,
+      `${photo.boxes.length} target ${photo.boxes.length === 1 ? 'box' : 'boxes'}`,
+      photo.lightingLabel, photo.sourceLabel, photo.origin
+    ].filter(Boolean).join(' · ');
+    byId('earlier').disabled = index === 0;
+    byId('later').disabled = index + 1 === filtered.length;
+  }
+
+  function applyFilters() {
+    filtered = window.phase2Photos.filter((photo) =>
+      (!selection.value || (selection.value === 'baseline' && photo.split === 'test' && photo.origin === 'Phase 1 400') ||
+       (selection.value === 'new' && photo.origin === 'New forest candidate')) &&
+      (!split.value || photo.split === split.value) &&
+      (!subject.value || photo.subject === subject.value) &&
+      (!lighting.value || photo.lighting === lighting.value)
+    );
+    page = 0;
+    render();
+  }
+
+  function changePage(direction, jump) {
+    page += direction;
+    render();
+    if (jump) byId('range').scrollIntoView({block: 'start'});
+  }
+
+  filters.forEach((field) => field.addEventListener('change', applyFilters));
+  byId('boxes').addEventListener('change', (event) => document.body.classList.toggle('hide-boxes', !event.target.checked));
+  byId('prev').addEventListener('click', () => changePage(-1, false));
+  byId('next').addEventListener('click', () => changePage(1, false));
+  byId('back').addEventListener('click', () => changePage(-1, true));
+  byId('forward').addEventListener('click', () => changePage(1, true));
+  byId('earlier').addEventListener('click', () => showPhoto(selected - 1));
+  byId('later').addEventListener('click', () => showPhoto(selected + 1));
+  byId('close').addEventListener('click', () => viewer.close());
+  viewer.addEventListener('close', () => opener?.focus());
+  viewer.addEventListener('keydown', (event) => {
+    if (event.key === 'ArrowLeft' && selected > 0) showPhoto(selected - 1);
+    if (event.key === 'ArrowRight' && selected + 1 < filtered.length) showPhoto(selected + 1);
+  });
+  applyFilters();
+})();
+</script>
+</body>
+</html>

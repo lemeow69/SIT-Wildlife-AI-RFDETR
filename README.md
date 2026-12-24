@@ -141,6 +141,36 @@ python scripts/run.py train small399 --output runs/fresh399
 python scripts/run.py train small399 --resume runs/fresh399/checkpoint_9.ckpt --output runs/resumed399
 ~~~
 
+## Explore a full checkout
+
+Use the **main** branch for the full dataset and galleries. The smaller **handover** branch is a recovery copy with links and annotations. If you cloned that branch first, fetch main and switch to it in a clean checkout. Keep restored files in a separate folder to avoid conflicts.
+
+Open [galleries/index.html](galleries/index.html) locally in a browser. Select a split, species or lighting condition where available. Toggle boxes to inspect labels. The [prediction viewer](galleries/compare.html) compares the four models against the same 113 ground truths. The 400 experiment's original training images are in `datasets/phase2_400/originals`. The 399 training directory contains both originals and saved variants. Use the membership files to distinguish them. Records without boxes are intentional.
+
+The following checks need no GPU. Run them from the repository root in a virtual environment. The augmentation commands replay the saved offline transformations and check pixels and boxes. Random training-time transforms are transient. The split command reconstructs the recorded assignment in a new directory.
+
+~~~bash
+python -m pip install -r requirements-eval.txt
+python scripts/verify.py
+python scripts/compare.py --output runs/recomputed.json
+python scripts/verify_results.py
+python scripts/augmentation.py 399
+python scripts/augmentation.py 400
+python scripts/split.py 399 runs/split399
+~~~
+
+## Private downloads
+
+The [Phase 2 release](https://github.com/lemeow69/SIT-Wildlife-AI-RFDETR/releases/tag/phase2-v1) is the mirror for the four final EMA exports and optional source archives. If unavailable, use the Drive manifests below. Full checkpoints and alternative best weights stay on Drive. Sign into the GitHub CLI with project access. The download command checks the file against its training record.
+
+~~~bash
+python scripts/run.py download small400
+gh release download phase2-v1 -p 'originals-*.zip' -D downloads
+(cd downloads && shasum -a 256 -c ../image_sources/archive.sha256)
+~~~
+
+The thirteen ZIPs contain 2,318 unique raw photographs named by SHA-256. Six raw files were withheld for metadata review. Their prepared images, labels and attribution are retained. The archives are optional for inference, evaluation and training from the prepared images. See the [source register](image_sources/all.tsv) before reusing any photographs.
+
 ## What to try next
 
 1. Keep the full 400 dataset fixed and change only the maximum daytime rotation from 12° to 5°. Rotating elongated animals can enlarge axis-aligned labels. The current experiments changed both augmentation and source diversity, so they cannot isolate that explanation for the mAP difference.

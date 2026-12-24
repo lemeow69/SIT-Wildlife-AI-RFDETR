@@ -1,0 +1,530 @@
+{
+  "small400": {
+    "0.50": {
+      "images": 113,
+      "boxes": 108,
+      "overall": {
+        "precision": 0.9649963238672916,
+        "recall": 0.9731481481481481,
+        "f1": 0.9688369935044849,
+        "tp": 105,
+        "fp": 4,
+        "fn": 3,
+        "mAP_50_95": 0.6619497171894702,
+        "mAP_50": 0.9961332190911398,
+        "mAP_75": 0.7889269955104748,
+        "mAR": 0.8072321937321936
+      },
+      "by_species": {
+        "clouded_monitor": {
+          "tp": 25,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "AP_50_95": 0.5443048170268986,
+          "AR": 0.8239999999999998
+        },
+        "common_emerald_dove": {
+          "tp": 26,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.9629629629629629,
+          "recall": 1.0,
+          "f1": 0.9811320754716981,
+          "AP_50_95": 0.7234211969003786,
+          "AR": 0.823076923076923
+        },
+        "white_crested_laughingthrush": {
+          "tp": 29,
+          "fp": 2,
+          "fn": 1,
+          "precision": 0.9354838709677419,
+          "recall": 0.9666666666666667,
+          "f1": 0.9508196721311475,
+          "AP_50_95": 0.6473354714992071,
+          "AR": 0.7633333333333333
+        },
+        "spotted_dove": {
+          "tp": 25,
+          "fp": 1,
+          "fn": 2,
+          "precision": 0.9615384615384616,
+          "recall": 0.9259259259259259,
+          "f1": 0.9433962264150944,
+          "AP_50_95": 0.7327373833313964,
+          "AR": 0.8185185185185185
+        }
+      },
+      "negative_images": {
+        "empty_forest": {
+          "images": 11,
+          "images_with_fp": 0,
+          "fp_boxes": 0,
+          "image_fp_rate": 0.0
+        },
+        "non_target_animal": {
+          "images": 2,
+          "images_with_fp": 0,
+          "fp_boxes": 0,
+          "image_fp_rate": 0.0
+        }
+      }
+    },
+    "0.80": {
+      "overall": {
+        "precision": 0.99,
+        "recall": 0.9538888888888889,
+        "f1": 0.971429901817311,
+        "tp": 103,
+        "fp": 1,
+        "fn": 5
+      },
+      "by_species": {
+        "clouded_monitor": {
+          "tp": 24,
+          "fp": 0,
+          "fn": 1,
+          "precision": 1.0,
+          "recall": 0.96,
+          "f1": 0.9795918367346939
+        },
+        "common_emerald_dove": {
+          "tp": 26,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "white_crested_laughingthrush": {
+          "tp": 29,
+          "fp": 0,
+          "fn": 1,
+          "precision": 1.0,
+          "recall": 0.9666666666666667,
+          "f1": 0.9830508474576272
+        },
+        "spotted_dove": {
+          "tp": 24,
+          "fp": 1,
+          "fn": 3,
+          "precision": 0.96,
+          "recall": 0.8888888888888888,
+          "f1": 0.9230769230769231
+        }
+      },
+      "negative_images": {
+        "empty_forest": {
+          "images": 11,
+          "images_with_fp": 0,
+          "fp_boxes": 0,
+          "image_fp_rate": 0.0
+        },
+        "non_target_animal": {
+          "images": 2,
+          "images_with_fp": 0,
+          "fp_boxes": 0,
+          "image_fp_rate": 0.0
+        }
+      }
+    }
+  },
+  "medium400": {
+    "0.50": {
+      "images": 113,
+      "boxes": 108,
+      "overall": {
+        "precision": 0.9631766381766382,
+        "recall": 0.9731481481481481,
+        "f1": 0.9678967813540511,
+        "tp": 105,
+        "fp": 4,
+        "fn": 3,
+        "mAP_50_95": 0.678501886567792,
+        "mAP_50": 0.9975561208194552,
+        "mAP_75": 0.7752471435359286,
+        "mAR": 0.78552849002849
+      },
+      "by_species": {
+        "clouded_monitor": {
+          "tp": 25,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.9615384615384616,
+          "recall": 1.0,
+          "f1": 0.9803921568627451,
+          "AP_50_95": 0.5970555342905872,
+          "AR": 0.752
+        },
+        "common_emerald_dove": {
+          "tp": 26,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.9629629629629629,
+          "recall": 1.0,
+          "f1": 0.9811320754716981,
+          "AP_50_95": 0.7332010592362953,
+          "AR": 0.823076923076923
+        },
+        "white_crested_laughingthrush": {
+          "tp": 29,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.9666666666666667,
+          "recall": 0.9666666666666667,
+          "f1": 0.9666666666666667,
+          "AP_50_95": 0.6482300228329738,
+          "AR": 0.7633333333333334
+        },
+        "spotted_dove": {
+          "tp": 25,
+          "fp": 1,
+          "fn": 2,
+          "precision": 0.9615384615384616,
+          "recall": 0.9259259259259259,
+          "f1": 0.9433962264150944,
+          "AP_50_95": 0.7355209299113117,
+          "AR": 0.8037037037037038
+        }
+      },
+      "negative_images": {
+        "empty_forest": {
+          "images": 11,
+          "images_with_fp": 0,
+          "fp_boxes": 0,
+          "image_fp_rate": 0.0
+        },
+        "non_target_animal": {
+          "images": 2,
+          "images_with_fp": 1,
+          "fp_boxes": 1,
+          "image_fp_rate": 0.5
+        }
+      }
+    },
+    "0.80": {
+      "overall": {
+        "precision": 0.9806547619047619,
+        "recall": 0.937962962962963,
+        "f1": 0.9582488167680865,
+        "tp": 101,
+        "fp": 2,
+        "fn": 7
+      },
+      "by_species": {
+        "clouded_monitor": {
+          "tp": 25,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "common_emerald_dove": {
+          "tp": 26,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "white_crested_laughingthrush": {
+          "tp": 27,
+          "fp": 1,
+          "fn": 3,
+          "precision": 0.9642857142857143,
+          "recall": 0.9,
+          "f1": 0.9310344827586207
+        },
+        "spotted_dove": {
+          "tp": 23,
+          "fp": 1,
+          "fn": 4,
+          "precision": 0.9583333333333334,
+          "recall": 0.8518518518518519,
+          "f1": 0.9019607843137255
+        }
+      },
+      "negative_images": {
+        "empty_forest": {
+          "images": 11,
+          "images_with_fp": 0,
+          "fp_boxes": 0,
+          "image_fp_rate": 0.0
+        },
+        "non_target_animal": {
+          "images": 2,
+          "images_with_fp": 0,
+          "fp_boxes": 0,
+          "image_fp_rate": 0.0
+        }
+      }
+    }
+  },
+  "small399": {
+    "0.50": {
+      "images": 113,
+      "boxes": 108,
+      "overall": {
+        "precision": 0.8625,
+        "recall": 0.927962962962963,
+        "f1": 0.893013468013468,
+        "tp": 100,
+        "fp": 16,
+        "fn": 8,
+        "mAP_50_95": 0.756652584303496,
+        "mAP_50": 0.9659414033003898,
+        "mAP_75": 0.884846531663874,
+        "mAR": 0.8692934472934473
+      },
+      "by_species": {
+        "clouded_monitor": {
+          "tp": 24,
+          "fp": 6,
+          "fn": 1,
+          "precision": 0.8,
+          "recall": 0.96,
+          "f1": 0.8727272727272727,
+          "AP_50_95": 0.7030683916479885,
+          "AR": 0.868
+        },
+        "common_emerald_dove": {
+          "tp": 26,
+          "fp": 2,
+          "fn": 0,
+          "precision": 0.9285714285714286,
+          "recall": 1.0,
+          "f1": 0.9629629629629629,
+          "AP_50_95": 0.8254823900555502,
+          "AR": 0.9076923076923078
+        },
+        "white_crested_laughingthrush": {
+          "tp": 27,
+          "fp": 3,
+          "fn": 3,
+          "precision": 0.9,
+          "recall": 0.9,
+          "f1": 0.9,
+          "AP_50_95": 0.7206371523166232,
+          "AR": 0.82
+        },
+        "spotted_dove": {
+          "tp": 23,
+          "fp": 5,
+          "fn": 4,
+          "precision": 0.8214285714285714,
+          "recall": 0.8518518518518519,
+          "f1": 0.8363636363636363,
+          "AP_50_95": 0.777422403193822,
+          "AR": 0.8814814814814815
+        }
+      },
+      "negative_images": {
+        "empty_forest": {
+          "images": 11,
+          "images_with_fp": 1,
+          "fp_boxes": 2,
+          "image_fp_rate": 0.09090909090909091
+        },
+        "non_target_animal": {
+          "images": 2,
+          "images_with_fp": 2,
+          "fp_boxes": 2,
+          "image_fp_rate": 1.0
+        }
+      }
+    },
+    "0.80": {
+      "overall": {
+        "precision": 0.966314935064935,
+        "recall": 0.7513390313390313,
+        "f1": 0.8426373626373627,
+        "tp": 81,
+        "fp": 3,
+        "fn": 27
+      },
+      "by_species": {
+        "clouded_monitor": {
+          "tp": 17,
+          "fp": 0,
+          "fn": 8,
+          "precision": 1.0,
+          "recall": 0.68,
+          "f1": 0.8095238095238095
+        },
+        "common_emerald_dove": {
+          "tp": 23,
+          "fp": 1,
+          "fn": 3,
+          "precision": 0.9583333333333334,
+          "recall": 0.8846153846153846,
+          "f1": 0.92
+        },
+        "white_crested_laughingthrush": {
+          "tp": 21,
+          "fp": 1,
+          "fn": 9,
+          "precision": 0.9545454545454546,
+          "recall": 0.7,
+          "f1": 0.8076923076923077
+        },
+        "spotted_dove": {
+          "tp": 20,
+          "fp": 1,
+          "fn": 7,
+          "precision": 0.9523809523809523,
+          "recall": 0.7407407407407407,
+          "f1": 0.8333333333333334
+        }
+      },
+      "negative_images": {
+        "empty_forest": {
+          "images": 11,
+          "images_with_fp": 0,
+          "fp_boxes": 0,
+          "image_fp_rate": 0.0
+        },
+        "non_target_animal": {
+          "images": 2,
+          "images_with_fp": 0,
+          "fp_boxes": 0,
+          "image_fp_rate": 0.0
+        }
+      }
+    }
+  },
+  "medium399": {
+    "0.50": {
+      "images": 113,
+      "boxes": 108,
+      "overall": {
+        "precision": 0.8909035409035408,
+        "recall": 0.9172222222222222,
+        "f1": 0.9036492374727669,
+        "tp": 99,
+        "fp": 12,
+        "fn": 9,
+        "mAP_50_95": 0.7472137922441289,
+        "mAP_50": 0.96654298898508,
+        "mAP_75": 0.8776625321468734,
+        "mAR": 0.8678461538461537
+      },
+      "by_species": {
+        "clouded_monitor": {
+          "tp": 22,
+          "fp": 4,
+          "fn": 3,
+          "precision": 0.8461538461538461,
+          "recall": 0.88,
+          "f1": 0.8627450980392157,
+          "AP_50_95": 0.6941187627050369,
+          "AR": 0.8360000000000001
+        },
+        "common_emerald_dove": {
+          "tp": 26,
+          "fp": 2,
+          "fn": 0,
+          "precision": 0.9285714285714286,
+          "recall": 1.0,
+          "f1": 0.9629629629629629,
+          "AP_50_95": 0.843520095660009,
+          "AR": 0.9153846153846154
+        },
+        "white_crested_laughingthrush": {
+          "tp": 27,
+          "fp": 3,
+          "fn": 3,
+          "precision": 0.9,
+          "recall": 0.9,
+          "f1": 0.9,
+          "AP_50_95": 0.6609890787182011,
+          "AR": 0.8200000000000001
+        },
+        "spotted_dove": {
+          "tp": 24,
+          "fp": 3,
+          "fn": 3,
+          "precision": 0.8888888888888888,
+          "recall": 0.8888888888888888,
+          "f1": 0.8888888888888888,
+          "AP_50_95": 0.7902272318932684,
+          "AR": 0.9
+        }
+      },
+      "negative_images": {
+        "empty_forest": {
+          "images": 11,
+          "images_with_fp": 0,
+          "fp_boxes": 0,
+          "image_fp_rate": 0.0
+        },
+        "non_target_animal": {
+          "images": 2,
+          "images_with_fp": 2,
+          "fp_boxes": 2,
+          "image_fp_rate": 1.0
+        }
+      }
+    },
+    "0.80": {
+      "overall": {
+        "precision": 0.9803846153846154,
+        "recall": 0.8155698005698006,
+        "f1": 0.887241481922333,
+        "tp": 88,
+        "fp": 2,
+        "fn": 20
+      },
+      "by_species": {
+        "clouded_monitor": {
+          "tp": 19,
+          "fp": 0,
+          "fn": 6,
+          "precision": 1.0,
+          "recall": 0.76,
+          "f1": 0.8636363636363636
+        },
+        "common_emerald_dove": {
+          "tp": 25,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.9615384615384616,
+          "recall": 0.9615384615384616,
+          "f1": 0.9615384615384616
+        },
+        "white_crested_laughingthrush": {
+          "tp": 24,
+          "fp": 1,
+          "fn": 6,
+          "precision": 0.96,
+          "recall": 0.8,
+          "f1": 0.8727272727272727
+        },
+        "spotted_dove": {
+          "tp": 20,
+          "fp": 0,
+          "fn": 7,
+          "precision": 1.0,
+          "recall": 0.7407407407407407,
+          "f1": 0.851063829787234
+        }
+      },
+      "negative_images": {
+        "empty_forest": {
+          "images": 11,
+          "images_with_fp": 0,
+          "fp_boxes": 0,
+          "image_fp_rate": 0.0
+        },
+        "non_target_animal": {
+          "images": 2,
+          "images_with_fp": 0,
+          "fp_boxes": 0,
+          "image_fp_rate": 0.0
+        }
+      }
+    }
+  }
+}

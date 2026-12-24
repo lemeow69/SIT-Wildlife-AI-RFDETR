@@ -68,5 +68,6 @@ def main():
         print(name, 'mAP',round(full['overall']['mAP_50_95'],4),'FP/FN',
               [(t,x['overall']['fp'],x['overall']['fn']) for t,x in summary[name].items()])
     if args.output:
+        args.output.parent.mkdir(parents=True,exist_ok=True)
         with args.output.open('x') as f:json.dump(summary,f,indent=2)
 if __name__=='__main__':main()
