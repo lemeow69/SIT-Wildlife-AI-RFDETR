@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Field notes • Wildlife AI</title>
+<style>
+*{box-sizing:border-box}body{background:#101e19;color:#f6f6ea;font:16px/1.6 system-ui;margin:0 auto;max-width:1120px;padding:5% 4%}header{border-bottom:1px solid #486258;padding-bottom:22px;margin-bottom:30px}h1,h2{font:normal clamp(36px,6vw,66px)/1.05 Georgia;margin:10px 0 16px}h2{font-size:28px}b,small{color:#b6d9b5;letter-spacing:.13em;text-transform:uppercase;font-size:12px}main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(390px,100%),1fr));gap:24px}article{border-radius:14px;overflow:hidden;background:#1d3028;border:1px solid #40584c}img{width:100%;height:230px;object-fit:contain;background:#0a110d}section{padding:20px}a{color:#ccedbd;text-underline-offset:4px;display:inline-block;margin:6px 14px 4px 0}p{margin:0 0 12px;color:#c1d2c7}footer{padding:24px 0}
+</style>
+<header><b>SIT Wildlife AI &nbsp; / &nbsp; Phase 2</b><h1>Wildlife field gallery</h1>
+<p>Four species, two training datasets. Small and Medium share the photos in each run. Open a gallery to inspect labels or compare what changed during training.</p></header>
+<main>
+<article><img src="399/previews/P_00010095-1.jpg" alt="Original training sample"><section><small>01 &nbsp; Gentle augmentation</small><h2>399 training images</h2><p>180 originals plus 219 variants. 113 validation and 113 test photos.</p>
+<a href="399/browse.html">Explore all splits</a><a href="399/index.html">Compare transformations</a></section></article>
+<article><img src="400/augmentation_review/previews/P_00010958_0.jpg" alt="Clouded monitor"><section><small>02 &nbsp; 400 originals per species</small><h2>1,796 training images</h2><p>One saved variant per training photo. 224 validation and 224 test photos.</p>
+<a href="400/gallery/index.html">Saved images</a><a href="400/originals/index.html">Originals</a><a href="400/augmentation_review/index.html">Transformations</a></section></article>
+<article><img src="occlusion/boxed/OC-3-01.jpg" alt="Partially obscured bird"><section><small>03 &nbsp; Independent test</small><h2>Partly hidden animals</h2><p>20 photos per species. Green boxes show the reference labels.</p><a href="occlusion/index.html">Inspect all 80 photos</a></section></article>
+<article><img src="occlusion/boxed/OC-4-01.jpg" alt="Spotted dove"><section><small>04 &nbsp; Matched comparison</small><h2>Where did the models differ?</h2><p>Compare the four detectors on the same 113 photos, including empty forest and other animals.</p><a href="compare.html">Compare predictions</a></section></article>
+</main><footer><a href="../documentation/report.pdf">Read the handover</a><a href="../RIGHTS.md">Photo credits and reuse</a></footer></html>
