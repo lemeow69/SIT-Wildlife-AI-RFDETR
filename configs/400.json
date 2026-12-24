@@ -1,0 +1,50 @@
+{
+  "rfdetr": "1.11.2",
+  "model_resolution": [
+    640,
+    640
+  ],
+  "train_config": {
+    "aug_config": {
+      "HorizontalFlip": {
+        "p": 0.5
+      },
+      "RandomBrightnessContrast": {
+        "brightness_limit": 0.1,
+        "contrast_limit": 0.1,
+        "p": 0.3
+      }
+    },
+    "augmentation_backend": "cpu",
+    "multi_scale": false,
+    "expanded_scales": false,
+    "scale_jitter": false,
+    "square_resize_div_64": true
+  },
+  "preset": "AUG_CONSERVATIVE",
+  "offline": {
+    "engine": "Pillow; same function and source-ID seeds as Phase 2 200",
+    "rotation_degrees": "absolute 3 to 12, random sign; absolute 2 to 5 for low-light/night",
+    "saturation_factor": "0.92 to 1.08 for day-like target photos; 1.0 for low-light/night and negatives",
+    "fits_entire_frame": true,
+    "variants_per_source": 1,
+    "replaces_training_original": true,
+    "horizontal_flip": false,
+    "lighting_changes": false
+  },
+  "saved_images": {
+    "train": 1796,
+    "valid": 224,
+    "test": 224
+  },
+  "saved_target_training_images_per_species": 400,
+  "training_images_augmented_offline": 1796,
+  "prepared_files_sha256": "2fcdf8e233a5b80709896e5abf9166f0af6ef1e947ad3dc6f7bfd741a3ec1fe4",
+  "geometry_check": {
+    "train_boxes": 1729,
+    "boxes_lost_or_added": 0,
+    "maximum_coordinate_error_pixels": 0,
+    "clouded_monitor_median_box_envelope_extra_area": 0.33600037130750415
+  },
+  "training_started": false
+}
