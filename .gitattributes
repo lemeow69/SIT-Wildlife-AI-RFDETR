@@ -1,0 +1,6 @@
+*.jpg binary
+*.png binary
+*.pdf binary
+*.csv -text
+*.json -text
+*.py text eol=lf
