@@ -1,7 +1,7 @@
 # SIT Wildlife AI • RF-DETR
 
 **Phase 2 research handover for Mr Chandra and future students**  
-Tze Xuan · Private project · Four Singapore wildlife species
+Tze Xuan · Four Singapore wildlife species
 
 [Two-page handover](documentation/report.pdf) · [Results workbook](https://sitsingaporetechedu-my.sharepoint.com/:x:/g/personal/2500326_sit_singaporetech_edu_sg/IQDy6FE_DV1sS7rxcdgRVR67AR_trz4032AMEADeYki0d1c?web=1) · [Source credits](image_sources/all.tsv) · [Usage conditions](RIGHTS.md)
 
