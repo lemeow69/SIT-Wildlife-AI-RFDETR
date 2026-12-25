@@ -176,7 +176,3 @@ The thirteen ZIPs contain 2,318 unique raw photographs named by SHA-256. Six raw
 1. Keep the full 400 dataset fixed and change only the maximum daytime rotation from 12° to 5°. Rotating elongated animals can enlarge axis-aligned labels. The current experiments changed both augmentation and source diversity, so they cannot isolate that explanation for the mAP difference.
 2. Select a threshold on validation data with the reviewer’s tolerance for false alerts and missed sightings in mind. Check it on new camera-trap data from different sites. The existing tests have already informed model recommendations.
 3. Add real night images, especially white-crested laughingthrushes, and more unrelated animals. Keep infrared and colour examples separately identifiable. Test additional species before extrapolating the 399-image result.
-
-## Handover rules
-
-Keep this repository private. Grant GitHub access and cloud file access separately to approved project members. Keep original attribution and licence notices with every derivative. Do not publish photos, model files, credentials or location data to a public website. See [usage conditions](RIGHTS.md).
